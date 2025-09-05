@@ -195,21 +195,6 @@ Respecter les limites <strong>légales</strong> et <strong>matérielles</strong>
 </li>
 </ul>
 <hr>
-<h2>🔀 États &amp; événements</h2>
-<pre><code class="language-mermaid">stateDiagram-v2
-    [*] --&gt; Idle
-
-    Idle --&gt; Scanning: Tag détecté
-    Scanning --&gt; TagPage: Succès\nnavigate tag/{uid}
-    Scanning --&gt; Idle: Annulation / Échec
-
-    Idle --&gt; Route: Tap (Flows/History/Tags/Emulate/Settings/Device)
-    Route --&gt; Idle: Back
-
-    Settings: Long-press
-    Settings --&gt; Idle: Toggle HackMode (persisté)
-</code></pre>
-<hr>
 <h2>♿ Accessibilité &amp; feedback</h2>
 <ul>
 <li>
