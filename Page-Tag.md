@@ -110,37 +110,34 @@ Actions : **Annuler**, **Valider**
 ---
 
 ## 🔀 États & événements
-### États & événements — Mermaid
-
-```mermaid
 %%{init: {'theme':'base'}}%%
 stateDiagram-v2
-    direction TB
-    [*] --> Viewing
+  direction LR
+  [*] --> Viewing
 
-    %% Entrées depuis la page Tag
-    Viewing --> CopyWait: Tap Copier
-    Viewing --> Emulating: Tap Émuler (ON)
-    Viewing --> FormatWait: Tap Formater
-    Viewing --> WritePage: Tap Écrire
-    Viewing --> SecurityPopup: Tap Cadenas
-    Viewing --> TagsList: Tap Cercle + icône
+  %% Entrées (courtes) depuis la page Tag
+  Viewing --> CopyWait: Copier
+  Viewing --> Emulating: Émuler (ON)
+  Viewing --> FormatWait: Formater
+  Viewing --> WritePage: Écrire
+  Viewing --> SecPopup: Cadenas
+  Viewing --> TagsList: Cercle+icône
 
-    %% Sorties / retours
-    CopyWait --> Viewing: OK / Annuler / Échec
-    Emulating --> Viewing: Tap Émuler (OFF)
-    FormatWait --> Viewing: OK / Annuler / Échec
-    WritePage --> Viewing: Back
-    SecurityPopup --> Viewing: Valider / Annuler
-    TagsList --> Viewing: Back
+  %% Sorties / retours
+  CopyWait   --> Viewing: OK / Annuler / Échec
+  Emulating  --> Viewing: Émuler (OFF)
+  FormatWait --> Viewing: OK / Annuler / Échec
+  WritePage  --> Viewing: Back
+  SecPopup   --> Viewing: Valider / Annuler
+  TagsList   --> Viewing: Back
 
-    %% Sous-états
-    state CopyWait {
-      [*] --> WaitingTag
-      WaitingTag: Présenter le badge
-    }
+  %% Sous-états compacts
+  state CopyWait {
+    [*] --> WaitingTag
+    WaitingTag: Présenter badge
+  }
 
-    state FormatWait {
-      [*] --> Confirm
-      Confirm: Confirmer puis présenter
-    }
+  state FormatWait {
+    [*] --> Confirm
+    Confirm: Confirmer\npuis présenter
+  }
