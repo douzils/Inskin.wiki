@@ -1,249 +1,121 @@
-<blockquote>
-<p>Point d’entrée pour <strong>scanner un tag</strong>, <strong>naviguer</strong> (flows, historique, tags), <strong>émuler</strong>, <strong>gérer les périphériques</strong> et <strong>ouvrir les paramètres</strong>.<br>
-L’écran écoute en continu le <strong>NFC/RFID</strong>.</p>
-</blockquote>
-<blockquote>
-<p>[!IMPORTANT]<br>
-L’écran comporte <strong>8 éléments</strong> interactifs.</p>
-</blockquote>
-<hr>
-<h2>Table des matières</h2>
-<ul>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#%EF%B8%8F-vue-densemble">Vue d’ensemble</a></p>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#%EF%B8%8F-layout--%C3%A9l%C3%A9ments">Layout &amp; éléments</a></p>
-<ul>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#r%C3%A9sum%C3%A9-express">Résumé express</a></p>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#d%C3%A9tails">Détails</a></p>
-</li>
-</ul>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-comportement-nfcrfid">Comportement NFC/RFID</a></p>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-popup-scan-en-cours">Popup “Scan en cours”</a></p>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-accessibilit%C3%A9--feedback">Accessibilité &amp; feedback</a></p>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-t%C3%A9l%C3%A9m%C3%A9trie--logs-optionnel">Télémétrie &amp; logs (optionnel)</a></p>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-crit%C3%A8res-dacceptation-dod">Critères d’acceptation (DoD)</a></p>
-</li>
-<li>
-<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-routes">Routes</a></p>
-</li>
-</ul>
-<hr>
-<h2>🗺️ Vue d’ensemble</h2>
-<p><strong>Éléments présents :</strong> Flows (HL), Historique (HR), <strong>Cercle central (scan)</strong>, Texte “Scannez un Tag”, <strong>4 points</strong> de chargement, <strong>Périphérique externe</strong> (si connecté), <strong>Émulation</strong> (BL), <strong>Paramètres</strong> (BR, long-press = Mode Hack).</p>
-<hr>
-<h2>🎛️ Layout &amp; éléments</h2>
-<h3>Résumé express</h3>
+<html>
+<body>
+<!--StartFragment--><blockquote style="box-sizing: border-box; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; padding: 0px 1em; color: rgb(145, 152, 161); border-left: 4px solid rgb(61, 68, 77); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px;">Page centrée sur<span> </span><strong style="box-sizing: border-box; font-weight: 600;">un tag scanné</strong><span> </span>: infos techniques +<span> </span><strong style="box-sizing: border-box; font-weight: 600;">actions rapides</strong><span> </span>(copier, émuler, formater, écrire) + navigation (historique, liste, détail).<br style="box-sizing: border-box;">Respecte les préférences d’<strong style="box-sizing: border-box; font-weight: 600;">accessibilité</strong><span> </span>(réduction d’animations, contrastes).</p></blockquote><div class="markdown-alert markdown-alert-important" style="box-sizing: border-box; padding: 8px 16px; margin-bottom: 16px; color: rgb(240, 246, 252); border-left: 4px solid rgb(137, 87, 229); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p class="markdown-alert-title" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; display: flex; font-weight: 500; align-items: center; line-height: 1; color: rgb(171, 125, 248);"><svg class="octicon octicon-report mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Important</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px;">Cette page comporte<span> </span><strong style="box-sizing: border-box; font-weight: 600;">17 éléments</strong><span> </span>interactifs.</p></div><hr style="box-sizing: border-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background: rgb(61, 68, 77); border: 0px; padding: 0px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 class="heading-element" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid rgba(61, 68, 77, 0.7);">🧭 Sommaire</h2><a id="user-content--sommaire" class="anchor" aria-label="Permalink: 🧭 Sommaire" href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-sommaire" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; float: left; padding-right: 4px; margin: auto; line-height: 1; position: absolute; top: 19.0938px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; transform: translateY(calc(-50% - 0.3rem)); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-vue-densemble" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Vue d’ensemble</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-layout--%C3%A9l%C3%A9ments" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Layout &amp; éléments</a><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 0px;"><li style="box-sizing: border-box;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#r%C3%A9sum%C3%A9-express" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Résumé express</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#d%C3%A9tails-des-17-%C3%A9l%C3%A9ments" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Détails des 17 éléments</a></li></ul></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-s%C3%A9curit%C3%A9-cadenas" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">🔐 Sécurité (cadenas)</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-stockage--visualisation" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">💾 Stockage &amp; visualisation</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-%C3%A9tats--%C3%A9v%C3%A9nements" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">🔀 États &amp; événements</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-accessibilit%C3%A9--feedback" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">♿ Accessibilité &amp; feedback</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-t%C3%A9l%C3%A9m%C3%A9trie-optionnel" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">📈 Télémétrie</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-crit%C3%A8res-dacceptation-dod" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">✅ Critères d’acceptation</a></li><li style="box-sizing: border-box; margin-top: 0.25em;"><a href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-routes" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">🔗 Routes</a></li></ul><hr style="box-sizing: border-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background: rgb(61, 68, 77); border: 0px; padding: 0px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 class="heading-element" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid rgba(61, 68, 77, 0.7);">🗺️ Vue d’ensemble</h2><a id="user-content-️-vue-densemble" class="anchor" aria-label="Permalink: 🗺️ Vue d’ensemble" href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#%EF%B8%8F-vue-densemble" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; float: left; padding-right: 4px; margin: auto; line-height: 1; position: absolute; top: 19.0938px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; transform: translateY(calc(-50% - 0.3rem)); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; font-weight: 600;">Haut</strong><span> </span>:<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Retour</code><span> </span>·<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Historique</code><span> </span>·<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Type</code><span> </span>·<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Infos secteurs</code><span> </span>·<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">UID</code><br style="box-sizing: border-box;"><strong style="box-sizing: border-box; font-weight: 600;">Centre</strong><span> </span>:<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Cercle + icône</code><span> </span>(custom) +<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Cadenas</code><span> </span>(sécurité)<br style="box-sizing: border-box;"><strong style="box-sizing: border-box; font-weight: 600;">Bas</strong><span> </span>:<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Nom</code><span> </span>·<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Stockage utilisé</code><span> </span>·<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Barre + Légende</code><span> </span>·<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Plus d’infos</code><span> </span>→<span> </span><code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px;">Chevron</code><span> </span>(détail)</p><hr style="box-sizing: border-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background: rgb(61, 68, 77); border: 0px; padding: 0px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 class="heading-element" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid rgba(61, 68, 77, 0.7);">🎛️ Layout &amp; éléments</h2><a id="user-content-️-layout--éléments" class="anchor" aria-label="Permalink: 🎛️ Layout &amp; éléments" href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#%EF%B8%8F-layout--%C3%A9l%C3%A9ments" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; float: left; padding-right: 4px; margin: auto; line-height: 1; position: absolute; top: 19.0938px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; transform: translateY(calc(-50% - 0.3rem)); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div><div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h3 class="heading-element" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.25em; font-weight: 600; line-height: 1.25;">Résumé express</h3><a id="user-content-résumé-express" class="anchor" aria-label="Permalink: Résumé express" href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#r%C3%A9sum%C3%A9-express" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; float: left; padding-right: 4px; margin: auto; line-height: 1; position: absolute; top: 12.5px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; transform: translateY(-50%); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+# | Élément | Emplacement | Icône/Visuel | Tap (court) | Long-press (aide)
+-- | -- | -- | -- | -- | --
+1 | Retour | Haut gauche | Chevron ◀ | Accueil | —
+2 | Historique | Haut droit | Horloge | history | Panneau d’aide (bas)
+3 | Type du tag | Haut centre | Libellé type | Copie du type | Aide sur le type
+4 | Infos secteurs | Sous le type | #secteurs / #blocs / B/bloc | Copie | Aide structure + cas du tag
+5 | UID | Sous infos | UID formaté | Copie UID | Aide “Qu’est-ce qu’un UID ?”
+6 | Copier | Rang 1/4 à gauche | Icône copie | Attente de scan (clone) | Aide limites
+7 | Émuler | Rang 2/4 à gauche | Puce | ON/OFF émulation | Aide HCE & limites
+8 | Formater | Rang 3/4 à droite | Gomme/disque | Attente de scan | Aide portée/risques
+9 | Écrire | Rang 4/4 à droite | Stylo | Ouvre page d’écriture | Aide gabarits/encodage
+10 | Cercle + icône | Centre | Antenne NFC (par défaut) | Liste des tags | Picker d’icônes
+11 | Cadenas | Coin HD du cercle | R/W + couleurs | Popup sécurité | Aide protections
+12 | Nom du tag | Sous le cercle | Texte | Copie | Renommer
+13 | Stockage utilisé | Sous le nom | utilisé/total | Alterne bits/blocs/% | Aide unités
+14 | Barre de stockage | Sous #13 | Segments colorés | Détail/simplification | Vue brute colorisée
+15 | Légende | Sous la barre | Pastilles | Affiche % | Glossaire
+16 | Plus d’infos | Pied de page | Lien texte | Scroll vers détail | —
+17 | Chevron détail | Sous #16 | Chevron ▼ | Scroll vers détail | —
 
-Élément | Emplacement | Icône/Visuel | Appui court | Appui long (aide)
--- | -- | -- | -- | --
-Flows | Haut gauche | Nœuds/graph | flows | Tooltip sous le bouton (“Enchaînez des actions…”)
-Historique | Haut droit | Horloge | history | Tooltip en bas (“Derniers scans & actions”)
-Cercle central (scan) | Centre | Cercle noir + antenne NFC, respiration 1,6 s | tags (liste façon contacts) | Tooltip vers le bas (“Gérez vos tags…”)
-Texte | Sous le cercle | “Scannez un Tag” | — | —
-4 points | Bas du cercle | Clignotement séquentiel | — | —
-Périphérique externe | Carte circulaire (si présent) | Pastille état | device/{id} | Tooltip (“Contrôlez un périphérique…”)
-Émulation | Bas gauche | Puce | emulate | Tooltip (“Émulez un tag via HCE…”)
-Paramètres | Bas droit | Engrenage | settings | Toggle Mode Hack + changement couleur + snackbar
-
-
-<h3>Détails</h3>
-<ul>
-<li>
-<p>Icône : nœuds/graph (système nodal)</p>
-</li>
-<li>
-<p>Tap → <code inline="">flows</code></p>
-</li>
-<li>
-<p>Long-press → aide sous le bouton (<em>“Enchaînez des actions à partir d’un scan ou d’un événement système.”</em>), se ferme au relâchement + 1,5 s</p>
-</li>
-</ul>
-<ul>
-<li>
-<p>Icône : horloge</p>
-</li>
-<li>
-<p>Tap → <code inline="">history</code></p>
-</li>
-<li>
-<p>Long-press → aide en bas (<em>“Consultez vos derniers scans et actions.”</em>)</p>
-</li>
-</ul>
-<ul>
-<li>
-<p>Visuel : cercle noir + antenne NFC, <strong>pulsation 1,6 s</strong> (easing InOut)</p>
-</li>
-<li>
-<p>Tap → <code inline="">tags</code> (liste style “répertoire de contacts”)</p>
-</li>
-<li>
-<p>Long-press → aide vers le bas (<em>“Gérez vos tags enregistrés, créez des fiches, lancez une action.”</em>)</p>
-</li>
-</ul>
-<ul>
-<li>
-<p>Idle : 100 %</p>
-</li>
-<li>
-<p>Scan : 60 % + haptique léger à l’ouverture de la popup</p>
-</li>
-</ul>
-<ul>
-<li>
-<p>Clignotent en séquence (≈ 250 ms/point), en boucle</p>
-</li>
-<li>
-<p>Visibles en <em>Idle</em> et <em>Scan</em>, calés sur l’animation de respiration</p>
-</li>
-</ul>
-<ul>
-<li>
-<p>Affiché <strong>uniquement</strong> si un périphérique compatible est détecté (ex. Proxmark)</p>
-</li>
-<li>
-<p>Tap → <code inline="">device/{id}</code></p>
-</li>
-<li>
-<p>Long-press → aide (<em>“Lecture/écriture/diagnostic”</em>)</p>
-</li>
-<li>
-<p>Pastille d’état : 🟢/🟠/🔴 (voir tableau)</p>
-</li>
-</ul>
-<ul>
-<li>
-<p>Icône : puce</p>
-</li>
-<li>
-<p>Tap → <code inline="">emulate</code> (page dérivée de <em>Tag</em>, entièrement modifiable)</p>
-</li>
-<li>
-<p>Long-press → aide (<em>“Émulez un tag compatible via HCE (limitations matérielles possibles).”</em>)</p>
-</li>
-</ul>
-<ul>
-<li>
-<p>Icône : engrenage</p>
-</li>
-<li>
-<p>Tap → <code inline="">settings</code></p>
-</li>
-<li>
-<p>Long-press → <strong>toggle Mode Hack</strong> + changement de couleur (ex. gris → vert acide) + snackbar <em>“Mode Hack activé/désactivé”</em> (persisté)</p>
-</li>
-</ul>
-<hr>
-<h2>📡 Comportement NFC/RFID</h2>
-<blockquote>
-<p>[!TIP]<br>
-<strong>Foreground dispatch</strong> actif sur l’Accueil : tout tag présenté est <strong>détecté</strong> puis <strong>analysé</strong>.</p>
-</blockquote>
-<ul>
-<li>
-<p><strong>Mode par défaut (Hack OFF)</strong> : lecture “propre” (UID, techno, NDEF) — <strong>aucune attaque</strong>.</p>
-</li>
-<li>
-<p><strong>Mode Hack ON</strong> : décodage avancé (essais de commandes supportées, heuristiques selon techno, et <strong>périphérique externe</strong> si présent).</p>
-</li>
-</ul>
-<blockquote>
-<p>[!WARNING]<br>
-Respecter les limites <strong>légales</strong> et <strong>matérielles</strong> du matériel et des technologies ciblées.</p>
-</blockquote>
-<hr>
-<h2>🪄 Popup “Scan en cours”</h2>
-<p>S’affiche <strong>plein écran</strong> dès détection du tag.</p>
-<ul>
-<li>
-<p>Cercle central + <strong>3 points animés</strong> (différents des 4 points <em>Idle</em>)</p>
-</li>
-<li>
-<p>Texte : <em>“Ne retirez pas le tag tant que le scan n’est pas terminé…”</em></p>
-</li>
-<li>
-<p><strong>Logs</strong> détaillés en temps réel (zone scroll) : techno, NDEF, essais Hack, erreurs</p>
-</li>
-<li>
-<p><strong>Annulation</strong> : <em>swipe-down</em> ou bouton <em>Annuler</em> → retour Accueil + log “Scan annulé”</p>
-</li>
-</ul>
-<p><strong>Fin de scan</strong></p>
-<ul>
-<li>
-<p>✅ <strong>Succès</strong> → navigation auto vers <code inline="">tag/{uid}</code> (payload : UID, techno, NDEF, métadonnées, diagnostics)</p>
-</li>
-<li>
-<p>⚠️ <strong>Échec</strong> → popup maintenue avec message + <strong>Réessayer</strong> / <strong>Fermer</strong></p>
-</li>
-</ul>
-<hr>
-<h2>♿ Accessibilité &amp; feedback</h2>
-<ul>
-<li>
-<p><strong>Haptique</strong> : début scan, fin scan, toggle Hack</p>
-</li>
-<li>
-<p><strong>TalkBack</strong> : <code inline="">contentDescription</code> complet (ex. <em>“Périphérique externe : prêt / erreur”</em>)</p>
-</li>
-<li>
-<p><strong>Contraste</strong> : pastille état ≥ <strong>AA</strong></p>
-</li>
-<li>
-<p><strong>Réduire les animations</strong> : <code inline="">Paramètres → Accessibilité</code></p>
-</li>
-</ul>
-<hr>
-<h2>📈 Télémétrie &amp; logs (optionnel)</h2>
-<p>Événements suggérés :<br>
-<code inline="">home_open</code>, <code inline="">nfc_detected</code>, <code inline="">scan_started</code>, <code inline="">scan_succeeded</code>, <code inline="">scan_failed</code>,<br>
-<code inline="">hackmode_toggled</code>, <code inline="">nav_click(route)</code>, <code inline="">device_status_changed(state)</code>.</p>
-<blockquote>
-<p>[!NOTE]<br>
-Possibilité d’<strong>export texte</strong> des logs de la popup pour le <strong>debug</strong>.</p>
-</blockquote>
-<hr>
-<h2>✅ Critères d’acceptation (DoD)</h2>
-<ul class="contains-task-list">
-<li class="task-list-item">
-<p><input type="checkbox" disabled=""> Tous les <strong>taps</strong> ouvrent la <strong>bonne route</strong></p>
-</li>
-<li class="task-list-item">
-<p><input type="checkbox" disabled=""> Tous les <strong>long-press</strong> montrent l’<strong>aide</strong> au bon endroit et se referment correctement</p>
-</li>
-<li class="task-list-item">
-<p><input type="checkbox" disabled=""> <strong>Mode Hack</strong> : long-press sur <strong>Paramètres</strong>, <strong>couleur</strong> à jour, <strong>persistance</strong> OK</p>
-</li>
-<li class="task-list-item">
-<p><input type="checkbox" disabled=""> <strong>Scan</strong> : popup plein écran, logs live, navigation <code inline="">tag/{uid}</code> au succès, annulation/erreur gérées</p>
-</li>
-<li class="task-list-item">
-<p><input type="checkbox" disabled=""> <strong>Périphérique externe</strong> : carte visible <strong>seulement si présent</strong>, pastille 🟢/🟠/🔴 correcte, navigation détail OK</p>
-</li>
-</ul>
-<hr>
-<h2>🔗 Routes</h2>
-<pre><code class="language-text">flows
-history
-tags
-emulate
-settings
-device/{id}
-tag/{uid}
-</code></pre></body></html><!--EndFragment-->
+<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; font-weight: 600;">Popup “Sécurité” (tap)</strong><br style="box-sizing: border-box;">Champs :<span> </span><em style="box-sizing: border-box;">Mot de passe actuel</em><span> </span>(si verrouillé),<span> </span><em style="box-sizing: border-box;">Nouveau</em>,<span> </span><em style="box-sizing: border-box;">Confirmation</em><br style="box-sizing: border-box;">Options :<span> </span><strong style="box-sizing: border-box; font-weight: 600;">Se souvenir</strong>,<span> </span><strong style="box-sizing: border-box; font-weight: 600;">Lecture</strong>,<span> </span><strong style="box-sizing: border-box; font-weight: 600;">Écriture</strong><br style="box-sizing: border-box;">Actions :<span> </span><strong style="box-sizing: border-box; font-weight: 600;">Annuler</strong>,<span> </span><strong style="box-sizing: border-box; font-weight: 600;">Valider</strong></p><div class="markdown-alert markdown-alert-warning" style="box-sizing: border-box; padding: 8px 16px; margin-bottom: 16px; color: rgb(240, 246, 252); border-left: 4px solid rgb(158, 106, 3); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p class="markdown-alert-title" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; display: flex; font-weight: 500; align-items: center; line-height: 1; color: rgb(210, 153, 34);"><svg class="octicon octicon-alert mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px;">Certaines protections sont<span> </span><strong style="box-sizing: border-box; font-weight: 600;">irréversibles</strong><span> </span>selon la techno. Demander une<span> </span><strong style="box-sizing: border-box; font-weight: 600;">confirmation explicite</strong>.</p></div><hr style="box-sizing: border-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background: rgb(61, 68, 77); border: 0px; padding: 0px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 class="heading-element" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid rgba(61, 68, 77, 0.7);">💾 Stockage &amp; visualisation</h2><a id="user-content--stockage--visualisation" class="anchor" aria-label="Permalink: 💾 Stockage &amp; visualisation" href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-stockage--visualisation" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; float: left; padding-right: 4px; margin: auto; line-height: 1; position: absolute; top: 19.0938px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; transform: translateY(calc(-50% - 0.3rem)); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><strong style="box-sizing: border-box; font-weight: 600;">Stockage utilisé</strong><span> </span>: alterne<span> </span><strong style="box-sizing: border-box; font-weight: 600;">bits</strong>,<span> </span><strong style="box-sizing: border-box; font-weight: 600;">blocs</strong>,<span> </span><strong style="box-sizing: border-box; font-weight: 600;">%</strong></li><li style="box-sizing: border-box; margin-top: 0.25em;"><strong style="box-sizing: border-box; font-weight: 600;">Barre segmentée</strong><span> </span><em style="box-sizing: border-box;">(ex.)</em><span> </span>: Système ~15 % · Sécurité ~25 % · Données ~30 % · Libre = reste</li><li style="box-sizing: border-box; margin-top: 0.25em;"><strong style="box-sizing: border-box; font-weight: 600;">Légende</strong><span> </span>: pastilles +<span> </span><strong style="box-sizing: border-box; font-weight: 600;">%</strong><span> </span>(optionnels)</li></ul><hr style="box-sizing: border-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background: rgb(61, 68, 77); border: 0px; padding: 0px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="markdown-heading" style="box-sizing: border-box; position: relative; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 class="heading-element" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid rgba(61, 68, 77, 0.7);">🔀 États &amp; événements</h2><a id="user-content--états--événements" class="anchor" aria-label="Permalink: 🔀 États &amp; événements" href="https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-%C3%A9tats--%C3%A9v%C3%A9nements" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; float: left; padding-right: 4px; margin: auto; line-height: 1; position: absolute; top: 19.0938px; left: -28px; display: flex; width: 28px; height: 28px; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; transform: translateY(calc(-50% - 0.3rem)); text-underline-offset: 0.2rem;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">%%{init: {'theme':'base'}}%% stateDiagram-v2 direction LR [*] --&gt; Viewing</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">%% Entrées (courtes) depuis la page Tag Viewing --&gt; CopyWait: Copier Viewing --&gt; Emulating: Émuler (ON) Viewing --&gt; FormatWait: Formater Viewing --&gt; WritePage: Écrire Viewing --&gt; SecPopup: Cadenas Viewing --&gt; TagsList: Cercle+icône</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">%% Sorties / retours CopyWait --&gt; Viewing: OK / Annuler / Échec Emulating --&gt; Viewing: Émuler (OFF) FormatWait --&gt; Viewing: OK / Annuler / Échec WritePage --&gt; Viewing: Back SecPopup --&gt; Viewing: Valider / Annuler TagsList --&gt; Viewing: Back</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">%% Sous-états compacts state CopyWait { [*] --&gt; WaitingTag WaitingTag: Présenter badge }</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px !important; color: rgb(240, 246, 252); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">state FormatWait { [*] --&gt; Confirm Confirm: Confirmer\npuis présenter }</p><!--EndFragment-->
 </body>
-</html>
+</html>Page centrée sur un tag scanné : infos techniques + actions rapides (copier, émuler, formater, écrire) + navigation (historique, liste, détail).
+Respecte les préférences d’accessibilité (réduction d’animations, contrastes).
+
+Important
+
+Cette page comporte 17 éléments interactifs.
+
+🧭 Sommaire
+[Vue d’ensemble](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-vue-densemble)
+[Layout & éléments](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-layout--%C3%A9l%C3%A9ments)
+[Résumé express](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#r%C3%A9sum%C3%A9-express)
+[Détails des 17 éléments](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#d%C3%A9tails-des-17-%C3%A9l%C3%A9ments)
+[🔐 Sécurité (cadenas)](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-s%C3%A9curit%C3%A9-cadenas)
+[💾 Stockage & visualisation](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-stockage--visualisation)
+[🔀 États & événements](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-%C3%A9tats--%C3%A9v%C3%A9nements)
+[♿ Accessibilité & feedback](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-accessibilit%C3%A9--feedback)
+[📈 Télémétrie](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-t%C3%A9l%C3%A9m%C3%A9trie-optionnel)
+[✅ Critères d’acceptation](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-crit%C3%A8res-dacceptation-dod)
+[🔗 Routes](https://github.com/douzils/Inskin/wiki/Page-Tag/84dabc374d6bc4d200edd63d056dc78be7292c1b#-routes)
+🗺️ Vue d’ensemble
+Haut : Retour · Historique · Type · Infos secteurs · UID
+Centre : Cercle + icône (custom) + Cadenas (sécurité)
+Bas : Nom · Stockage utilisé · Barre + Légende · Plus d’infos → Chevron (détail)
+
+🎛️ Layout & éléments
+Résumé express
+#	Élément	Emplacement	Icône/Visuel	Tap (court)	Long-press (aide)
+1	Retour	Haut gauche	Chevron ◀	Accueil	—
+2	Historique	Haut droit	Horloge	history	Panneau d’aide (bas)
+3	Type du tag	Haut centre	Libellé type	Copie du type	Aide sur le type
+4	Infos secteurs	Sous le type	#secteurs / #blocs / B/bloc	Copie	Aide structure + cas du tag
+5	UID	Sous infos	UID formaté	Copie UID	Aide “Qu’est-ce qu’un UID ?”
+6	Copier	Rang 1/4 à gauche	Icône copie	Attente de scan (clone)	Aide limites
+7	Émuler	Rang 2/4 à gauche	Puce	ON/OFF émulation	Aide HCE & limites
+8	Formater	Rang 3/4 à droite	Gomme/disque	Attente de scan	Aide portée/risques
+9	Écrire	Rang 4/4 à droite	Stylo	Ouvre page d’écriture	Aide gabarits/encodage
+10	Cercle + icône	Centre	Antenne NFC (par défaut)	Liste des tags	Picker d’icônes
+11	Cadenas	Coin HD du cercle	R/W + couleurs	Popup sécurité	Aide protections
+12	Nom du tag	Sous le cercle	Texte	Copie	Renommer
+13	Stockage utilisé	Sous le nom	utilisé/total	Alterne bits/blocs/%	Aide unités
+14	Barre de stockage	Sous #13	Segments colorés	Détail/simplification	Vue brute colorisée
+15	Légende	Sous la barre	Pastilles	Affiche %	Glossaire
+16	Plus d’infos	Pied de page	Lien texte	Scroll vers détail	—
+17	Chevron détail	Sous #16	Chevron ▼	Scroll vers détail	—
+Note
+
+Émulation ON → anneau vert pointillé qui tourne autour du cercle. Tap à nouveau → OFF.
+
+Détails des 17 éléments
+Retour — Chevron ◀ → Accueil
+Historique — Tap : history · Long-press : info-bulle bas
+Type du tag — Tap : copie · Long-press : fiche “type”
+Infos secteurs — Tap : copie · Long-press : secteurs/blocs + spécificités du tag
+UID — Tap : copie · Long-press : rôle/limites de l’UID
+Copier le tag — Tap : écran d’attente (présenter le tag cible) · Long-press : copiable selon techno/ACL/clefs
+Émuler le tag — Tap : ON/OFF (anneau animé) · Long-press : HCE & compatibilités
+Formater le tag — Tap : écran d’attente + confirmation · Long-press : portée (NDEF, blocs, clefs)
+Écrire sur le tag — Tap : page d’écriture (NDEF/RAW) · Long-press : gabarits, encodage, preview
+Cercle + icône — Tap : liste des tags · Long-press : sélecteur d’icônes
+Cadenas (sécurité) — Voir section Sécurité (états, badges R/W, popup)
+Nom du tag — Défaut : Type + numéro (ex. “NTAG215 #0042”) · Tap : copie · Long-press : renommer
+Stockage utilisé — Tap : alterne bits ↔ blocs ↔ % · Long-press : aide unités
+Barre de stockage — Segments : Système (🟧), Sécurité (🟥), Données (🟦), Libre (⬜) · Tap : +/- détail · Long-press : vue brute par blocs/secteurs
+Légende — Tap : affiche les % · Long-press : glossaire (NDEF, TLV, ACL, keys…)
+Plus d’infos — Tap : scroll vers la section de détail
+Chevron vers détail — Tap : scroll vers la section de détail
+🔐 Sécurité (cadenas)
+États visuels
+
+État	Icône & fond	Badges latéraux
+Non sécurisé	Cadenas ouvert · fond vert	—
+Sécurisé	Cadenas fermé · fond gris	R = lecture protégée · W = écriture protégée
+Mot de passe connu	Fond orange	Selon protections
+Popup “Sécurité” (tap)
+Champs : Mot de passe actuel (si verrouillé), Nouveau, Confirmation
+Options : Se souvenir, Lecture, Écriture
+Actions : Annuler, Valider
+
+Warning
+
+Certaines protections sont irréversibles selon la techno. Demander une confirmation explicite.
+
+💾 Stockage & visualisation
+Stockage utilisé : alterne bits, blocs, %
+Barre segmentée (ex.) : Système ~15 % · Sécurité ~25 % · Données ~30 % · Libre = reste
+Légende : pastilles + % (optionnels)
+🔀 États & événements
+%%{init: {'theme':'base'}}%% stateDiagram-v2 direction LR [*] --> Viewing
+
+%% Entrées (courtes) depuis la page Tag Viewing --> CopyWait: Copier Viewing --> Emulating: Émuler (ON) Viewing --> FormatWait: Formater Viewing --> WritePage: Écrire Viewing --> SecPopup: Cadenas Viewing --> TagsList: Cercle+icône
+
+%% Sorties / retours CopyWait --> Viewing: OK / Annuler / Échec Emulating --> Viewing: Émuler (OFF) FormatWait --> Viewing: OK / Annuler / Échec WritePage --> Viewing: Back SecPopup --> Viewing: Valider / Annuler TagsList --> Viewing: Back
+
+%% Sous-états compacts state CopyWait { [*] --> WaitingTag WaitingTag: Présenter badge }
+
+state FormatWait { [*] --> Confirm Confirm: Confirmer\npuis présenter }
