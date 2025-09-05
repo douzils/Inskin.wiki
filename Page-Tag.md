@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Voici une <strong>version 100% Markdown (GFM)</strong> qui rend correctement dans un Wiki GitHub (pas de HTML, liens d’ancrage internes, Mermaid au bon format). Copie-colle tel quel :</p>
+<!--StartFragment--><html><head></head><body><p>Voici le <strong>Markdown GFM corrigé</strong> (copie-colle tel quel dans le Wiki GitHub) :</p>
 <hr>
 <h1>Page <strong>Tag</strong> (Détail)</h1>
 <blockquote>
@@ -21,30 +21,30 @@ Cette page comporte <strong>17 éléments</strong> interactifs.</p>
 <p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#layout--elements">Layout &amp; éléments</a></p>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#resume-express">Résumé express</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#resume-express">Resume express</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#details-des-17-elements">Détails des 17 éléments</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#details-des-17-elements">Details des 17 elements</a></p>
 </li>
 </ul>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#securite-cadenas">Sécurité (cadenas)</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#securite-cadenas">Securite (cadenas)</a></p>
 </li>
 <li>
 <p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#stockage--visualisation">Stockage &amp; visualisation</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#etats--evenements">États &amp; événements</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#etats--evenements">Etats &amp; evenements</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilite--feedback">Accessibilité &amp; feedback</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilite--feedback">Accessibilite &amp; feedback</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#telemetrie-optionnel">Télémétrie (optionnel)</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#telemetrie-optionnel">Telemetrie (optionnel)</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#criteres-dacceptation-dod">Critères d’acceptation (DoD)</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#criteres-dacceptation-dod">Criteres d’acceptation (DoD)</a></p>
 </li>
 <li>
 <p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#routes">Routes</a></p>
@@ -66,27 +66,27 @@ Cette page comporte <strong>17 éléments</strong> interactifs.</p>
 <hr>
 <h2>Layout &amp; éléments</h2>
 <h3>Resume express</h3>
-### Résumé express
 
-| #  | Élément               | Emplacement       | Icône/Visuel                  | Tap (court)                 | Long-press (aide)            |
-|---:|-----------------------|-------------------|-------------------------------|-----------------------------|------------------------------|
-| 1  | **Retour**            | Haut gauche       | Chevron ◀                     | Accueil                     | —                            |
-| 2  | **Historique**        | Haut droit        | Horloge                       | `history`                   | Panneau d’aide bas           |
-| 3  | **Type du tag**       | Haut centre       | Libellé type                  | **Copie** du type           | Aide sur le type             |
-| 4  | **Infos secteurs**    | Sous le type      | `#secteurs / #blocs / B/bloc` | **Copie**                   | Aide structure + cas du tag  |
-| 5  | **UID**               | Sous infos        | UID formaté                   | **Copie UID**               | Aide “Qu’est-ce qu’un UID ?” |
-| 6  | **Copier**            | Rang 1/4 à gauche | Icône “copie”                 | **Attente de scan** (clone) | Aide sur limites             |
-| 7  | **Émuler**            | Rang 2/4 à gauche | Puce                          | **ON/OFF** émulation        | Aide HCE & limites           |
-| 8  | **Formater**          | Rang 3/4 à droite | Gomme/disque                  | **Attente de scan**         | Aide portée/risques          |
-| 9  | **Écrire**            | Rang 4/4 à droite | Stylo                         | Ouvre **page d’écriture**   | Aide gabarits/encodage       |
-| 10 | **Cercle + icône**    | Centre            | Antenne NFC (par défaut)      | **Liste des tags**          | **Sélecteur d’icônes**       |
-| 11 | **Cadenas**           | Coin HD du cercle | R/W + couleurs                | **Popup sécurité**          | Aide protections             |
-| 12 | **Nom du tag**        | Sous le cercle    | Texte                         | **Copie**                   | **Renommer**                 |
-| 13 | **Stockage utilisé**  | Sous le nom       | utilisé/total                 | Alterne **bits/blocs/%**    | Aide unités                  |
-| 14 | **Barre de stockage** | Sous #13          | Segments colorés              | Détail/simplification       | Vue brute colorisée          |
-| 15 | **Légende**           | Sous la barre     | Pastilles                     | Affiche **%**               | Glossaire                    |
-| 16 | **Plus d’infos**      | Pied de page      | Lien texte                    | Scroll vers **détail**      | —                            |
-| 17 | **Chevron détail**    | Sous #16          | Chevron ▼                     | Scroll vers **détail**      | —                            |
+# | Élément | Emplacement | Icône/Visuel | Tap (court) | Long-press (aide)
+-- | -- | -- | -- | -- | --
+1 | Retour | Haut gauche | Chevron ◀ | Accueil | —
+2 | Historique | Haut droit | Horloge | history | Panneau d’aide bas
+3 | Type du tag | Haut centre | Libellé type | Copie du type | Aide sur le type
+4 | Infos secteurs | Sous le type | #secteurs / #blocs / B/bloc | Copie | Aide structure + cas du tag
+5 | UID | Sous infos | UID formaté | Copie UID | Aide “Qu’est-ce qu’un UID ?”
+6 | Copier | Rang 1/4 à gauche | Icône “copie” | Attente de scan (clone) | Aide sur limites
+7 | Émuler | Rang 2/4 à gauche | Puce | ON/OFF émulation | Aide HCE & limites
+8 | Formater | Rang 3/4 à droite | Gomme/disque | Attente de scan | Aide portée/risques
+9 | Écrire | Rang 4/4 à droite | Stylo | Ouvre page d’écriture | Aide gabarits/encodage
+10 | Cercle + icône | Centre | Antenne NFC (par défaut) | Liste des tags | Picker d’icônes
+11 | Cadenas | Coin HD du cercle | R/W + couleurs | Popup sécurité | Aide protections
+12 | Nom du tag | Sous le cercle | Texte | Copie | Renommer
+13 | Stockage utilisé | Sous le nom | utilisé/total | Alterne bits/blocs/% | Aide unités
+14 | Barre de stockage | Sous #13 | Segments colorés | Détail/simplification | Vue brute colorisée
+15 | Légende | Sous la barre | Pastilles | Affiche % | Glossaire
+16 | Plus d’infos | Pied de page | Lien texte | Scroll vers détail | —
+17 | Chevron détail | Sous #16 | Chevron ▼ | Scroll vers détail | —
+
 
 <p><strong>Popup “Sécurité” (tap)</strong><br>
 Champs : <em>Mot de passe actuel</em> (si verrouillé), <em>Nouveau mot de passe</em>, <em>Confirmation</em><br>
@@ -192,7 +192,7 @@ format_wait
 write
 </code></pre></body></html><!--EndFragment-->
 </body>
-</html>Voici une **version 100% Markdown (GFM)** qui rend correctement dans un Wiki GitHub (pas de HTML, liens d’ancrage internes, Mermaid au bon format). Copie-colle tel quel :
+</html>Voici le **Markdown GFM corrigé** (copie-colle tel quel dans le Wiki GitHub) :
 
 ---
 
@@ -211,14 +211,14 @@ write
 * [[Vue d’ensemble](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#vue-densemble)](#vue-densemble)
 * [[Layout & éléments](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#layout--elements)](#layout--elements)
 
-  * [[Résumé express](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#resume-express)](#resume-express)
-  * [[Détails des 17 éléments](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#details-des-17-elements)](#details-des-17-elements)
-* [[Sécurité (cadenas)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#securite-cadenas)](#securite-cadenas)
+  * [[Resume express](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#resume-express)](#resume-express)
+  * [[Details des 17 elements](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#details-des-17-elements)](#details-des-17-elements)
+* [[Securite (cadenas)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#securite-cadenas)](#securite-cadenas)
 * [[Stockage & visualisation](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#stockage--visualisation)](#stockage--visualisation)
-* [[États & événements](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#etats--evenements)](#etats--evenements)
-* [[Accessibilité & feedback](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilite--feedback)](#accessibilite--feedback)
-* [[Télémétrie (optionnel)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#telemetrie-optionnel)](#telemetrie-optionnel)
-* [[Critères d’acceptation (DoD)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#criteres-dacceptation-dod)](#criteres-dacceptation-dod)
+* [[Etats & evenements](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#etats--evenements)](#etats--evenements)
+* [[Accessibilite & feedback](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilite--feedback)](#accessibilite--feedback)
+* [[Telemetrie (optionnel)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#telemetrie-optionnel)](#telemetrie-optionnel)
+* [[Criteres d’acceptation (DoD)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#criteres-dacceptation-dod)](#criteres-dacceptation-dod)
 * [[Routes](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#routes)](#routes)
 
 ---
@@ -260,16 +260,16 @@ write
 
 ---
 
-### Details des 17 éléments
+### Details des 17 elements
 
 1. **Retour** — Chevron ◀ → Accueil
 2. **Historique** — Tap : `history` · Long-press : info-bulle bas
 3. **Type du tag** — Tap : **copie** · Long-press : fiche “type”
 4. **Infos secteurs** — Tap : **copie** · Long-press : secteurs/blocs + spécificités du tag scanné
 5. **UID** — Tap : **copie** · Long-press : rôle/limites de l’UID
-6. **Copier le tag** — Tap : **écran d’attente** (présenter le tag cible) · Long-press : ce qui est copiable (techno/ACL/clefs)
+6. **Copier le tag** — Tap : **écran d’attente** (présenter le tag cible) · Long-press : ce qui est copiable (techno/ACL/clés)
 7. **Émuler le tag** — Tap : **ON/OFF** (anneau animé) · Long-press : HCE & compatibilités
-8. **Formater le tag** — Tap : **écran d’attente** + confirmation · Long-press : portée (NDEF, blocs, clefs)
+8. **Formater le tag** — Tap : **écran d’attente** + confirmation · Long-press : portée (NDEF, blocs, clés)
 9. **Écrire sur le tag** — Tap : **page d’écriture** (NDEF/RAW) · Long-press : gabarits, encodage, preview
 10. **Cercle + icône** — Tap : **liste des tags** · Long-press : **sélecteur d’icônes**
 11. **Cadenas (sécurité)** — Voir section **Sécurité** (états, badges **R/W**, popup)
