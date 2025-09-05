@@ -1,5 +1,8 @@
 <html>
 <body>
+<!--StartFragment--><html><head></head><body><p>Voici une <strong>version 100% Markdown (GFM)</strong> qui rend correctement dans un Wiki GitHub (pas de HTML, liens d’ancrage internes, Mermaid au bon format). Copie-colle tel quel :</p>
+<hr>
+<h1>Page <strong>Tag</strong> (Détail)</h1>
 <blockquote>
 <p>Page centrée sur <strong>un tag scanné</strong> : infos techniques + <strong>actions rapides</strong> (copier, émuler, formater, écrire) + navigation vers historique, liste et détail.<br>
 L’écran respecte les préférences d’accessibilité (réduction d’animations, contrastes).</p>
@@ -15,33 +18,33 @@ Cette page comporte <strong>17 éléments</strong> interactifs.</p>
 <p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#vue-densemble">Vue d’ensemble</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#layout--%C3%A9l%C3%A9ments">Layout &amp; éléments</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#layout--elements">Layout &amp; éléments</a></p>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#r%C3%A9sum%C3%A9-express">Résumé express</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#resume-express">Résumé express</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#d%C3%A9tails-des-17-%C3%A9l%C3%A9ments">Détails des 17 éléments</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#details-des-17-elements">Détails des 17 éléments</a></p>
 </li>
 </ul>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#s%C3%A9curit%C3%A9-cadenas">Sécurité (cadenas)</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#securite-cadenas">Sécurité (cadenas)</a></p>
 </li>
 <li>
 <p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#stockage--visualisation">Stockage &amp; visualisation</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#%C3%A9tats--%C3%A9v%C3%A9nements">États &amp; événements</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#etats--evenements">États &amp; événements</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilit%C3%A9--feedback">Accessibilité &amp; feedback</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilite--feedback">Accessibilité &amp; feedback</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#t%C3%A9l%C3%A9m%C3%A9trie-optionnel">Télémétrie (optionnel)</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#telemetrie-optionnel">Télémétrie (optionnel)</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#crit%C3%A8res-dacceptation-dod">Critères d’acceptation (DoD)</a></p>
+<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#criteres-dacceptation-dod">Critères d’acceptation (DoD)</a></p>
 </li>
 <li>
 <p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#routes">Routes</a></p>
@@ -49,12 +52,20 @@ Cette page comporte <strong>17 éléments</strong> interactifs.</p>
 </ul>
 <hr>
 <h2>Vue d’ensemble</h2>
-<p>Haut : <strong>Retour</strong>, <strong>Historique</strong>, <strong>Type</strong>, <strong>Infos secteurs</strong>, <strong>UID</strong><br>
-Centre : <strong>Cercle + icône</strong> (custom) + <strong>Cadenas (sécurité)</strong><br>
-Bas : <strong>Nom</strong>, <strong>Stockage utilisé</strong>, <strong>Barre + Légende</strong>, <strong>Plus d’infos</strong> → <strong>Chevron</strong> vers le détail</p>
+<ul>
+<li>
+<p><strong>Haut</strong> : Retour, Historique, Type, Infos secteurs, UID</p>
+</li>
+<li>
+<p><strong>Centre</strong> : Cercle + icône (custom) + <strong>Cadenas</strong> (sécurité)</p>
+</li>
+<li>
+<p><strong>Bas</strong> : Nom, Stockage utilisé, <strong>Barre + Légende</strong>, “Plus d’infos” → <strong>Chevron</strong> vers le détail</p>
+</li>
+</ul>
 <hr>
 <h2>Layout &amp; éléments</h2>
-<h3>Résumé express</h3>
+<h3>Resume express</h3>
 
 # | Élément | Emplacement | Icône/Visuel | Tap (court) | Long-press (aide)
 -- | -- | -- | -- | -- | --
@@ -99,7 +110,7 @@ Certaines protections sont <strong>irréversibles</strong> selon la techno. Dema
 </li>
 </ul>
 <hr>
-<h2>États &amp; événements</h2>
+<h2>Etats &amp; evenements</h2>
 <pre><code class="language-mermaid">stateDiagram-v2
     [*] --&gt; Viewing
 
@@ -122,7 +133,7 @@ Certaines protections sont <strong>irréversibles</strong> selon la techno. Dema
     TagsList --&gt; Viewing: Back
 </code></pre>
 <hr>
-<h2>Accessibilité &amp; feedback</h2>
+<h2>Accessibilite &amp; feedback</h2>
 <ul>
 <li>
 <p><strong>Haptique</strong> : copies, ON/OFF émulation, validation sécurité</p>
@@ -138,12 +149,12 @@ Certaines protections sont <strong>irréversibles</strong> selon la techno. Dema
 </li>
 </ul>
 <hr>
-<h2>Télémétrie (optionnel)</h2>
+<h2>Telemetrie (optionnel)</h2>
 <p><code inline="">tag_open</code>, <code inline="">copy_requested</code>, <code inline="">copy_completed</code>, <code inline="">emulation_on</code>, <code inline="">emulation_off</code>,<br>
 <code inline="">format_requested</code>, <code inline="">format_completed</code>, <code inline="">write_open</code>, <code inline="">security_open</code>, <code inline="">security_applied</code>,<br>
 <code inline="">name_changed</code>, <code inline="">unit_toggled(bits|blocks|percent)</code>, <code inline="">legend_percent_shown</code>.</p>
 <hr>
-<h2>Critères d’acceptation (DoD)</h2>
+<h2>Criteres d’acceptation (DoD)</h2>
 <ul class="contains-task-list">
 <li class="task-list-item">
 <p><input type="checkbox" disabled=""> <strong>Retour</strong> → Accueil ; <strong>Historique</strong> → <code inline="">history</code></p>
@@ -172,7 +183,7 @@ Certaines protections sont <strong>irréversibles</strong> selon la techno. Dema
 </ul>
 <hr>
 <h2>Routes</h2>
-<pre><code class="language-text">home
+<pre><code>home
 history
 tags            (liste)
 tag/{uid}       (cette page)
@@ -181,7 +192,7 @@ format_wait
 write
 </code></pre></body></html><!--EndFragment-->
 </body>
-</html>Voici une **version mieux formatée** à coller telle quelle dans ton Wiki GitHub :
+</html>Voici une **version 100% Markdown (GFM)** qui rend correctement dans un Wiki GitHub (pas de HTML, liens d’ancrage internes, Mermaid au bon format). Copie-colle tel quel :
 
 ---
 
@@ -198,31 +209,31 @@ write
 ## Sommaire
 
 * [[Vue d’ensemble](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#vue-densemble)](#vue-densemble)
-* [[Layout & éléments](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#layout--%C3%A9l%C3%A9ments)](#layout--éléments)
+* [[Layout & éléments](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#layout--elements)](#layout--elements)
 
-  * [[Résumé express](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#r%C3%A9sum%C3%A9-express)](#résumé-express)
-  * [[Détails des 17 éléments](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#d%C3%A9tails-des-17-%C3%A9l%C3%A9ments)](#détails-des-17-éléments)
-* [[Sécurité (cadenas)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#s%C3%A9curit%C3%A9-cadenas)](#sécurité-cadenas)
+  * [[Résumé express](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#resume-express)](#resume-express)
+  * [[Détails des 17 éléments](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#details-des-17-elements)](#details-des-17-elements)
+* [[Sécurité (cadenas)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#securite-cadenas)](#securite-cadenas)
 * [[Stockage & visualisation](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#stockage--visualisation)](#stockage--visualisation)
-* [[États & événements](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#%C3%A9tats--%C3%A9v%C3%A9nements)](#états--événements)
-* [[Accessibilité & feedback](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilit%C3%A9--feedback)](#accessibilité--feedback)
-* [[Télémétrie (optionnel)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#t%C3%A9l%C3%A9m%C3%A9trie-optionnel)](#télémétrie-optionnel)
-* [[Critères d’acceptation (DoD)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#crit%C3%A8res-dacceptation-dod)](#critères-dacceptation-dod)
+* [[États & événements](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#etats--evenements)](#etats--evenements)
+* [[Accessibilité & feedback](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#accessibilite--feedback)](#accessibilite--feedback)
+* [[Télémétrie (optionnel)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#telemetrie-optionnel)](#telemetrie-optionnel)
+* [[Critères d’acceptation (DoD)](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#criteres-dacceptation-dod)](#criteres-dacceptation-dod)
 * [[Routes](https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#routes)](#routes)
 
 ---
 
 ## Vue d’ensemble
 
-Haut : **Retour**, **Historique**, **Type**, **Infos secteurs**, **UID**
-Centre : **Cercle + icône** (custom) + **Cadenas (sécurité)**
-Bas : **Nom**, **Stockage utilisé**, **Barre + Légende**, **Plus d’infos** → **Chevron** vers le détail
+* **Haut** : Retour, Historique, Type, Infos secteurs, UID
+* **Centre** : Cercle + icône (custom) + **Cadenas** (sécurité)
+* **Bas** : Nom, Stockage utilisé, **Barre + Légende**, “Plus d’infos” → **Chevron** vers le détail
 
 ---
 
 ## Layout & éléments
 
-### Résumé express
+### Resume express
 
 |  # | Élément               | Emplacement       | Icône/Visuel                  | Tap (court)                 | Long-press (aide)            |
 | -: | --------------------- | ----------------- | ----------------------------- | --------------------------- | ---------------------------- |
@@ -249,14 +260,14 @@ Bas : **Nom**, **Stockage utilisé**, **Barre + Légende**, **Plus d’infos** �
 
 ---
 
-### Détails des 17 éléments
+### Details des 17 éléments
 
 1. **Retour** — Chevron ◀ → Accueil
 2. **Historique** — Tap : `history` · Long-press : info-bulle bas
 3. **Type du tag** — Tap : **copie** · Long-press : fiche “type”
 4. **Infos secteurs** — Tap : **copie** · Long-press : secteurs/blocs + spécificités du tag scanné
 5. **UID** — Tap : **copie** · Long-press : rôle/limites de l’UID
-6. **Copier le tag** — Tap : **écran d’attente** (présenter le tag cible) · Long-press : ce qui est copiable selon techno/ACL/clefs
+6. **Copier le tag** — Tap : **écran d’attente** (présenter le tag cible) · Long-press : ce qui est copiable (techno/ACL/clefs)
 7. **Émuler le tag** — Tap : **ON/OFF** (anneau animé) · Long-press : HCE & compatibilités
 8. **Formater le tag** — Tap : **écran d’attente** + confirmation · Long-press : portée (NDEF, blocs, clefs)
 9. **Écrire sur le tag** — Tap : **page d’écriture** (NDEF/RAW) · Long-press : gabarits, encodage, preview
@@ -271,7 +282,7 @@ Bas : **Nom**, **Stockage utilisé**, **Barre + Légende**, **Plus d’infos** �
 
 ---
 
-## Sécurité (cadenas)
+## Securite (cadenas)
 
 **États visuels**
 
@@ -299,7 +310,7 @@ Actions : **Annuler**, **Valider**
 
 ---
 
-## États & événements
+## Etats & evenements
 
 ```mermaid
 stateDiagram-v2
@@ -326,7 +337,7 @@ stateDiagram-v2
 
 ---
 
-## Accessibilité & feedback
+## Accessibilite & feedback
 
 * **Haptique** : copies, ON/OFF émulation, validation sécurité
 * **TalkBack** : `contentDescription` complets (ex. *“Sécurité : écriture protégée, mot de passe connu”*)
@@ -335,7 +346,7 @@ stateDiagram-v2
 
 ---
 
-## Télémétrie (optionnel)
+## Telemetrie (optionnel)
 
 `tag_open`, `copy_requested`, `copy_completed`, `emulation_on`, `emulation_off`,
 `format_requested`, `format_completed`, `write_open`, `security_open`, `security_applied`,
@@ -343,7 +354,7 @@ stateDiagram-v2
 
 ---
 
-## Critères d’acceptation (DoD)
+## Criteres d’acceptation (DoD)
 
 * [ ] **Retour** → Accueil ; **Historique** → `history`
 * [ ] **Type / Secteurs / UID / Nom** : tap = **copie**, long-press = **aide** (ou **renommer** pour Nom)
@@ -358,7 +369,7 @@ stateDiagram-v2
 
 ## Routes
 
-```text
+```
 home
 history
 tags            (liste)
