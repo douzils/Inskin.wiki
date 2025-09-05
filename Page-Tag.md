@@ -66,27 +66,27 @@ Cette page comporte <strong>17 éléments</strong> interactifs.</p>
 <hr>
 <h2>Layout &amp; éléments</h2>
 <h3>Resume express</h3>
+### Résumé express
 
-# | Élément | Emplacement | Icône/Visuel | Tap (court) | Long-press (aide)
--- | -- | -- | -- | -- | --
-1 | Retour | Haut gauche | Chevron ◀ | Accueil | —
-2 | Historique | Haut droit | Horloge | history | Panneau d’aide bas
-3 | Type du tag | Haut centre | Libellé type | Copie du type | Aide sur le type
-4 | Infos secteurs | Sous le type | #secteurs / #blocs / B/bloc | Copie | Aide structure + cas du tag
-5 | UID | Sous infos | UID formaté | Copie UID | Aide “Qu’est-ce qu’un UID ?”
-6 | Copier | Rang 1/4 à gauche | Icône “copie” | Attente de scan (clone) | Aide sur limites
-7 | Émuler | Rang 2/4 à gauche | Puce | ON/OFF émulation | Aide HCE & limites
-8 | Formater | Rang 3/4 à droite | Gomme/disque | Attente de scan | Aide portée/risques
-9 | Écrire | Rang 4/4 à droite | Stylo | Ouvre page d’écriture | Aide gabarits/encodage
-10 | Cercle + icône | Centre | Antenne NFC (par défaut) | Liste des tags | Picker d’icônes
-11 | Cadenas | Coin HD du cercle | R/W + couleurs | Popup sécurité | Aide protections
-12 | Nom du tag | Sous le cercle | Texte | Copie | Renommer
-13 | Stockage utilisé | Sous le nom | utilisé/total | Alterne bits/blocs/% | Aide unités
-14 | Barre de stockage | Sous #13 | Segments colorés | Détail/simplification | Vue brute colorisée
-15 | Légende | Sous la barre | Pastilles | Affiche % | Glossaire
-16 | Plus d’infos | Pied de page | Lien texte | Scroll vers détail | —
-17 | Chevron détail | Sous #16 | Chevron ▼ | Scroll vers détail | —
-
+| #  | Élément               | Emplacement       | Icône/Visuel                  | Tap (court)                 | Long-press (aide)            |
+|---:|-----------------------|-------------------|-------------------------------|-----------------------------|------------------------------|
+| 1  | **Retour**            | Haut gauche       | Chevron ◀                     | Accueil                     | —                            |
+| 2  | **Historique**        | Haut droit        | Horloge                       | `history`                   | Panneau d’aide bas           |
+| 3  | **Type du tag**       | Haut centre       | Libellé type                  | **Copie** du type           | Aide sur le type             |
+| 4  | **Infos secteurs**    | Sous le type      | `#secteurs / #blocs / B/bloc` | **Copie**                   | Aide structure + cas du tag  |
+| 5  | **UID**               | Sous infos        | UID formaté                   | **Copie UID**               | Aide “Qu’est-ce qu’un UID ?” |
+| 6  | **Copier**            | Rang 1/4 à gauche | Icône “copie”                 | **Attente de scan** (clone) | Aide sur limites             |
+| 7  | **Émuler**            | Rang 2/4 à gauche | Puce                          | **ON/OFF** émulation        | Aide HCE & limites           |
+| 8  | **Formater**          | Rang 3/4 à droite | Gomme/disque                  | **Attente de scan**         | Aide portée/risques          |
+| 9  | **Écrire**            | Rang 4/4 à droite | Stylo                         | Ouvre **page d’écriture**   | Aide gabarits/encodage       |
+| 10 | **Cercle + icône**    | Centre            | Antenne NFC (par défaut)      | **Liste des tags**          | **Sélecteur d’icônes**       |
+| 11 | **Cadenas**           | Coin HD du cercle | R/W + couleurs                | **Popup sécurité**          | Aide protections             |
+| 12 | **Nom du tag**        | Sous le cercle    | Texte                         | **Copie**                   | **Renommer**                 |
+| 13 | **Stockage utilisé**  | Sous le nom       | utilisé/total                 | Alterne **bits/blocs/%**    | Aide unités                  |
+| 14 | **Barre de stockage** | Sous #13          | Segments colorés              | Détail/simplification       | Vue brute colorisée          |
+| 15 | **Légende**           | Sous la barre     | Pastilles                     | Affiche **%**               | Glossaire                    |
+| 16 | **Plus d’infos**      | Pied de page      | Lien texte                    | Scroll vers **détail**      | —                            |
+| 17 | **Chevron détail**    | Sous #16          | Chevron ▼                     | Scroll vers **détail**      | —                            |
 
 <p><strong>Popup “Sécurité” (tap)</strong><br>
 Champs : <em>Mot de passe actuel</em> (si verrouillé), <em>Nouveau mot de passe</em>, <em>Confirmation</em><br>
