@@ -10,7 +10,7 @@ L’écran comporte <strong>8 éléments</strong> interactifs.</p>
 <h2>Table des matières</h2>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-vue-densemble">Vue d’ensemble</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#%EF%B8%8F-vue-densemble">Vue d’ensemble</a></p>
 </li>
 <li>
 <p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-layout--%C3%A9l%C3%A9ments">Layout &amp; éléments</a></p>
