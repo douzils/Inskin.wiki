@@ -110,25 +110,45 @@ Actions : **Annuler**, **Valider**
 ---
 
 ## 🔀 États & événements
-
-```mermaid
 stateDiagram-v2
     [*] --> Viewing
 
-    Viewing --> CopyWait: Tap "Copier"
-    CopyWait --> Viewing: Clone done / cancel / fail
+    %% Entrées (depuis l'écran Tag)
+    Viewing --> CopyWait: Tap Copier
+    Viewing --> Emulating: Tap Émuler (ON)
+    Viewing --> FormatWait: Tap Formater
+    Viewing --> WritePage: Tap Écrire
+    Viewing --> SecurityPopup: Tap Cadenas
+    Viewing --> TagsList: Tap Cercle + icône
 
-    Viewing --> Emulating: Tap "Émuler" (ON)
-    Emulating --> Viewing: Tap "Émuler" (OFF)
-
-    Viewing --> FormatWait: Tap "Formater"
-    FormatWait --> Viewing: Format done / cancel / fail
-
-    Viewing --> WritePage: Tap "Écrire"
+    %% Retours / issues
+    CopyWait --> Viewing: Clone OK
+    CopyWait --> Viewing: Annuler / Échec
+    Emulating --> Viewing: Tap Émuler (OFF)
+    FormatWait --> Viewing: Format OK
+    FormatWait --> Viewing: Annuler / Échec
     WritePage --> Viewing: Back
-
-    Viewing --> SecurityPopup: Tap "Cadenas"
     SecurityPopup --> Viewing: Valider / Annuler
-
-    Viewing --> TagsList: Tap "Cercle + icône"
     TagsList --> Viewing: Back
+
+    %% Détails & annotations
+    note right of Emulating
+      Anneau vert pointillé
+      autour du cercle
+    end note
+
+    note right of SecurityPopup
+      Options:
+      • Se souvenir
+      • Lecture / Écriture
+    end note
+
+    state CopyWait {
+      [*] --> WaitingTag
+      WaitingTag: Présenter le badge cible
+    }
+
+    state FormatWait {
+      [*] --> Confirm
+      Confirm: Confirmer puis présenter le badge
+    }
