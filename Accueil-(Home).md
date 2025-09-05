@@ -159,29 +159,6 @@ S’affiche **plein écran** dès détection du tag.
 
 ---
 
-## 🔀 États & événements (vue simple)
-
-```mermaid
-flowchart LR
-    Idle((Accueil))
-    Scan[[Popup Scan en cours]]
-    TagPage[/tag/{uid}/]
-    Route[/Route cible/]
-    HackMode{Mode Hack}
-
-    Idle -->|Tag détecté| Scan
-    Scan -->|Succès| TagPage
-    Scan -->|Annulation/Échec| Idle
-
-    Idle -->|Tap Flows/History/Tags/Emulate/Settings/Device| Route
-    Route --> Idle
-
-    Idle -->|Long-press Paramètres| HackMode
-    HackMode -->|Toggle ON/OFF (persisté)| Idle
-```
-
----
-
 ## ♿ Accessibilité & feedback
 
 * **Haptique** : début scan, fin scan, toggle Hack  
