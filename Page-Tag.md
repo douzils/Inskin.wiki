@@ -9,17 +9,17 @@
 ---
 
 ## 🧭 Sommaire
-- [Vue d’ensemble](#-vue-densemble)
-- [Layout & éléments](#-layout--éléments)
+- [Vue d’ensemble](#vue-densemble)
+- [Layout & éléments](#layout--éléments)
   - [Résumé express](#résumé-express)
   - [Détails des 17 éléments](#détails-des-17-éléments)
-- [🔐 Sécurité (cadenas)](#-sécurité-cadenas)
-- [💾 Stockage & visualisation](#-stockage--visualisation)
-- [🔀 États & événements](#-états--événements)
-- [♿ Accessibilité & feedback](#-accessibilité--feedback)
-- [📈 Télémétrie](#-télémétrie)
-- [✅ Critères d’acceptation](#-critères-dacceptation-dod)
-- [🔗 Routes](#-routes)
+- [🔐 Sécurité (cadenas)](#sécurité-cadenas)
+- [💾 Stockage & visualisation](#stockage--visualisation)
+- [🔀 États & événements](#états--événements)
+- [♿ Accessibilité & feedback](#accessibilité--feedback)
+- [📈 Télémétrie](#télémétrie)
+- [✅ Critères d’acceptation](#critères-dacceptation-dod)
+- [🔗 Routes](#routes)
 
 ---
 
@@ -75,7 +75,7 @@
 13. **Stockage utilisé** — Tap : alterne **bits ↔ blocs ↔ %** · Long-press : aide unités  
 14. **Barre de stockage** — Segments : **Système** (🟧), **Sécurité** (🟥), **Données** (🟦), **Libre** (⬜) · Tap : ± détail · Long-press : **vue brute** par blocs/secteurs  
 15. **Légende** — Tap : affiche les **%** · Long-press : glossaire (NDEF, TLV, ACL, keys…)  
-16. **Plus d’infos** — Tap : scroll vers la **section de détail**  
+16. **Plus d’informations** — Tap : scroll vers la **section de détail**  
 17. **Chevron vers détail** — Tap : scroll vers la **section de détail**
 
 ---
@@ -106,3 +106,38 @@ Actions : **Annuler**, **Valider**
 - **Légende** : pastilles + % (optionnels)
 
 ---
+
+## 🔀 États & événements
+
+```mermaid
+%%{init: {'theme':'base'}}%%
+stateDiagram-v2
+  direction LR
+  [*] --> Viewing
+
+  %% Entrées (courtes) depuis la page Tag
+  Viewing --> CopyWait  : Copier
+  Viewing --> Emulating : Émuler (ON)
+  Viewing --> FormatWait: Formater
+  Viewing --> WritePage : Écrire
+  Viewing --> SecPopup  : Cadenas
+  Viewing --> TagsList  : Cercle+icône
+
+  %% Sorties / retours
+  CopyWait   --> Viewing : OK / Annuler / Échec
+  Emulating  --> Viewing : Émuler (OFF)
+  FormatWait --> Viewing : OK / Annuler / Échec
+  WritePage  --> Viewing : Back
+  SecPopup   --> Viewing : Valider / Annuler
+  TagsList   --> Viewing : Back
+
+  %% Sous-états compacts
+  state CopyWait {
+    [*] --> WaitingTag
+    WaitingTag : Présenter le badge
+  }
+
+  state FormatWait {
+    [*] --> Confirm
+    Confirm : Confirmer\npuis présenter le badge
+  }
