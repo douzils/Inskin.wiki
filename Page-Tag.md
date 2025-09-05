@@ -141,3 +141,48 @@ stateDiagram-v2
     [*] --> Confirm
     Confirm : Confirmer\npuis présenter le badge
   }
+
+♿ Accessibilité & feedback
+
+Haptique : copies, ON/OFF émulation, validation sécurité
+
+TalkBack : contentDescription complets (ex. “Sécurité : écriture protégée, mot de passe connu”)
+
+Réduction d’animations : désactiver la rotation de l’anneau si demandé
+
+Contrastes : pastilles/segments ≥ AA
+
+📈 Télémétrie
+
+tag_open, copy_requested, copy_completed, emulation_on, emulation_off,
+format_requested, format_completed, write_open, security_open, security_applied,
+name_changed, unit_toggled(bits|blocks|percent), legend_percent_shown.
+
+✅ Critères d’acceptation (DoD)
+
+ Retour → Accueil ; Historique → history
+
+ Type / Secteurs / UID / Nom : tap = copie, long-press = aide (ou renommer pour Nom)
+
+ Copier / Émuler / Formater / Écrire : tap = action, long-press = aide
+
+ Émulation : anneau vert animé ON/OFF conforme
+
+ Cadenas : états (vert/gris/orange) + badges R/W ; popup complète
+
+ Stockage : unités OK ; barre segmentée + légende avec %
+
+ Plus d’infos / Chevron : scroll vers la section Détail
+
+ Accessibilité : labels TalkBack, contrastes, retours haptiques
+
+🔗 Routes
+home
+history
+tags            (liste)
+tag/{uid}       (cette page)
+copy_wait
+format_wait
+write
+
+::contentReference[oaicite:0]{index=0}
