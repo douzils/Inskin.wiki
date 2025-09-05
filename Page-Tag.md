@@ -1,5 +1,3 @@
-# Page **Tag** (Détail)
-
 > Page centrée sur **un tag scanné** : infos techniques + **actions rapides** (copier, émuler, formater, écrire) + navigation (historique, liste, détail).  
 > Respecte les préférences d’accessibilité (réduction d’animations, contrastes).
 
@@ -108,35 +106,6 @@ Actions : **Annuler**, **Valider**
 - **Stockage utilisé** : alterne **bits**, **blocs**, **%**  
 - **Barre segmentée** (ex.) : Système ~15 % · Sécurité ~25 % · Données ~30 % · Libre = reste  
 - **Légende** : pastilles + **%** (optionnels)
-
----
-
-## 🔀 États & événements (diagramme compact)
-
-```mermaid
-flowchart LR
-    Viewing((Tag - Vue))
-    CopyWait[[Attente copie]]
-    Emulating{{Émulation ON}}
-    FormatWait[[Attente formatage]]
-    WritePage[/Écriture/]
-    SecPopup["Popup sécurité"]
-    TagsList[/Liste des tags/]
-
-    Viewing -->|Copier| CopyWait
-    Viewing -->|Émuler (ON)| Emulating
-    Viewing -->|Formater| FormatWait
-    Viewing -->|Écrire| WritePage
-    Viewing -->|Cadenas| SecPopup
-    Viewing -->|Cercle + icône| TagsList
-
-    CopyWait -->|OK / Annuler / Échec| Viewing
-    Emulating -->|Émuler (OFF)| Viewing
-    FormatWait -->|OK / Annuler / Échec| Viewing
-    WritePage -->|Back| Viewing
-    SecPopup -->|Valider / Annuler| Viewing
-    TagsList -->|Back| Viewing
-```
 
 ---
 
