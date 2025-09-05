@@ -13,36 +13,33 @@ L’écran comporte <strong>8 éléments</strong> interactifs.</p>
 <p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#%EF%B8%8F-vue-densemble">Vue d’ensemble</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-layout--%C3%A9l%C3%A9ments">Layout &amp; éléments</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#%EF%B8%8F-layout--%C3%A9l%C3%A9ments">Layout &amp; éléments</a></p>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#r%C3%A9sum%C3%A9-express">Résumé express</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#r%C3%A9sum%C3%A9-express">Résumé express</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#d%C3%A9tails">Détails</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#d%C3%A9tails">Détails</a></p>
 </li>
 </ul>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-comportement-nfcrfid">Comportement NFC/RFID</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-comportement-nfcrfid">Comportement NFC/RFID</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-popup-scan-en-cours">Popup “Scan en cours”</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-popup-scan-en-cours">Popup “Scan en cours”</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-%C3%A9tats--%C3%A9v%C3%A9nements">États &amp; événements</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-accessibilit%C3%A9--feedback">Accessibilité &amp; feedback</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-accessibilit%C3%A9--feedback">Accessibilité &amp; feedback</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-t%C3%A9l%C3%A9m%C3%A9trie--logs-optionnel">Télémétrie &amp; logs (optionnel)</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-t%C3%A9l%C3%A9m%C3%A9trie--logs-optionnel">Télémétrie &amp; logs (optionnel)</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-crit%C3%A8res-dacceptation-dod">Critères d’acceptation (DoD)</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-crit%C3%A8res-dacceptation-dod">Critères d’acceptation (DoD)</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/g/g-p-68ac54e3a3e081919fbe5da3505e35a8-inskin/c/68bac196-5294-8331-9ffd-841e72ab3424#-routes">Routes</a></p>
+<p><a href="https://github.com/douzils/Inskin/wiki/Accueil-(Home)#-routes">Routes</a></p>
 </li>
 </ul>
 <hr>
