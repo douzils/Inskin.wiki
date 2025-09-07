@@ -2,30 +2,6 @@
 
 _Point d’entrée de l’application. Permet de scanner un tag, accéder aux sections Flows, Historique, Tags, émuler un tag, gérer un périphérique externe et ouvrir les paramètres. L’écran reste en écoute NFC/RFID en continu._
 
-## Sommaire
-
-Vue D'ensemble
-
-Flows
-
-Historique
-
-Cercle central (Scan)
-
-Texte “Scannez un Tag”
-
-4 points d’animation
-
-Périphérique externe
-
-Émulation
-
-Paramètres
-
-Actions et déclencheurs
-
-Notes particulières
-
 ### Vue d’ensemble
 ***
 
