@@ -4,6 +4,9 @@ _Point d’entrée de l’application. Permet de scanner un tag, accéder aux se
 
 ### Vue d’ensemble
 ***
+<img width="1080" height="1920" alt="Page D'acceuil (2)" src="https://github.com/user-attachments/assets/b9fc4645-fd72-4f0a-a449-accef6d99ffa" />
+<img width="1080" height="1920" alt="Page D'acceuil (periphérique connecter)" src="https://github.com/user-attachments/assets/41534712-30a7-4687-90de-1b53ef295956" />
+<img width="1080" height="1920" alt="Page D'acceuil" src="https://github.com/user-attachments/assets/43fcac01-ac02-436e-8110-c8fda2b11b1c" />
 
 
 Haut gauche : Flows
