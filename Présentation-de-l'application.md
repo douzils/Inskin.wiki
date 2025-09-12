@@ -264,26 +264,27 @@
 </table>
 
 ---
-
 <p align="center">
-  <a href="#accueil-home">⬆️ Retour en haut</a> • <a href="#vue-densemble">Résumé</a> • <a href="#7-émulation">Émulation</a>
+  <a href="#page-dattente-de-scan">⬆️ Retour en haut</a> • <a href="#vue-densemble-scan">Résumé</a> • <a href="#6-bouton-annuler">Annuler</a>
 </p>
-# Page d’attente de Scan
+
+# Page de Scan en cours
 
 <p align="center">
   <a href="#vue-densemble-scan"><img src="https://img.shields.io/badge/Etat-Scan%20en%20cours-yellow?style=for-the-badge"></a>
   <a href="#6-bouton-annuler"><img src="https://img.shields.io/badge/Actions-Annuler%20•%20Logs%20•%20Aide-blue?style=for-the-badge"></a>
-  <a href="#8-succès--échec"><img src="https://img.shields.io/badge/Résultat-Succès%20%7C%20Échec-orange?style=for-the-badge"></a>
+  <a href="#8-succes--echec"><img src="https://img.shields.io/badge/Resultat-Succes%20%7C%20Echec-orange?style=for-the-badge"></a>
 </p>
 
 > ### 🎯 Objectif
-> Attendre la présentation d’un tag **NFC/RFID**, fournir un **feedback visuel/haptique**, afficher des **logs temps réel**, puis ouvrir la fiche **`tag/{uid}`** en cas de succès.
+> Attendre la présentation d’un tag **NFC/RFID**, fournir un **feedback visuel/haptique**, afficher des **logs temps réel**, puis ouvrir **`tag/{uid}`** en cas de succès.
 
-**Sommaire rapide :** [Vue d’ensemble](#vue-densemble-scan) • [Cercle](#1-cercle-de-scan) • [Texte](#2-texte-scan) • [Points](#3-points-animés) • [Logs](#4-logs-temps-réel) • [Haptique/Son](#5-haptique--son) • [Annuler](#6-bouton-annuler) • [Timeout/Erreurs](#7-timeout--erreurs) • [Succès/Échec](#8-succès--échec)
+**Sommaire rapide :** [Vue d’ensemble](#vue-densemble-scan) • [Cercle](#1-cercle-de-scan) • [Texte](#2-texte-scannez-un-tag) • [Points](#3-points-animes) • [Logs](#4-logs-temps-reel) • [Haptique/Son](#5-haptique--son) • [Annuler](#6-bouton-annuler) • [Timeout/Erreurs](#7-timeout--erreurs) • [Succès/Échec](#8-succes--echec)
 
 ---
 
 ## Vue d’ensemble (Scan)
+
 <table>
   <thead>
     <tr>
@@ -297,19 +298,16 @@
   <tbody>
     <tr>
       <td rowspan="8" valign="top" align="center">
-        <img src="https://github.com/user-attachments/assets/812f2edc-2238-4cbb-b7ed-b1487819e8b8" alt="Popup Scan" width="220"><br>
-        <sub>— Overlay de scan —</sub>
+        <img src="https://github.com/user-attachments/assets/d3a2105b-d554-4880-8ddf-9d4eb00bc9ae" alt="Vue d'ensemble overlay" width="220"><br>
+        <sub>— Aperçu de l’overlay de scan —</sub>
       </td>
       <td>1</td><td><a href="#1-cercle-de-scan"><strong>Cercle de scan</strong></a></td><td>Focalise l’action</td><td>Animation “respiration”</td>
     </tr>
     <tr>
-      <td>2</td><td><a href="#2-texte-scan"><strong>Texte “Scannez un Tag”</strong></a></td><td>Instruction</td><td>Opacité 60 % pendant le scan</td>
+      <td>2</td><td><a href="#2-texte-scannez-un-tag"><strong>Texte “Scannez un Tag”</strong></a></td><td>Instruction</td><td>Opacité 60 % pendant le scan</td>
     </tr>
     <tr>
-      <td>3</td><td><a href="#3-points-animés"><strong>4 points animés</strong></a></td><td>Progression</td><td>Synchronisés avec le cercle</td>
-    </tr>
-    <tr>
-      <td>4</td><td><a href="#4-logs-temps-réel"><strong>Logs temps réel</strong></a></td><td>Debug/retour</td><td>UID, techno, erreurs</td>
+      <td>4</td><td><a href="#4-logs-temps-reel"><strong>Logs temps réel</strong></a></td><td>Debug/retour</td><td>UID, techno, erreurs</td>
     </tr>
     <tr>
       <td>5</td><td><a href="#5-haptique--son"><strong>Haptique / Son</strong></a></td><td>Feedback</td><td>Vibration au start/success</td>
@@ -321,7 +319,7 @@
       <td>7</td><td><a href="#7-timeout--erreurs"><strong>Timeout / Erreurs</strong></a></td><td>Sécurité</td><td>Message + Réessayer</td>
     </tr>
     <tr>
-      <td>8</td><td><a href="#8-succès--échec"><strong>Succès / Échec</strong></a></td><td>Sortie</td><td>Route <code>tag/{uid}</code> ou fermeture</td>
+      <td>8</td><td><a href="#8-succes--echec"><strong>Succès / Échec</strong></a></td><td>Sortie</td><td>Route <code>tag/{uid}</code> ou fermeture</td>
     </tr>
   </tbody>
 </table>
@@ -332,7 +330,7 @@
 <table>
   <tr>
     <td width="200" valign="top">
-      <img src="https://github.com/user-attachments/assets/812f2edc-2238-4cbb-b7ed-b1487819e8b8" alt="Cercle" width="180">
+      <img src="https://github.com/user-attachments/assets/d875c8f8-ca24-451f-9fe5-e6900fda82cf" alt="Cercle de chargement" width="180">
       <br><sub>— Cœur de l’overlay —</sub>
     </td>
     <td valign="top">
@@ -348,11 +346,11 @@
 
 ---
 
-## 2. Texte “Scannez un Tag”
+## 2. Texte “Laisser le tags en place”
 <table>
   <tr>
     <td width="200" valign="top">
-      <img src="https://github.com/user-attachments/assets/f7ef9852-338b-4175-9f8b-ba50387be933" alt="Texte Scan" width="200">
+      <img src="https://github.com/user-attachments/assets/9b8639cc-53d7-4021-937c-33e4361df3e9" alt="Laisser le tags en place" width="220">
       <br><sub>— Instruction —</sub>
     </td>
     <td valign="top">
@@ -366,29 +364,11 @@
 
 ---
 
-## 3. Points animés
+## 3. Logs temps réel
 <table>
   <tr>
     <td width="200" valign="top">
-      <img src="https://github.com/user-attachments/assets/6e0e537e-6e49-4f70-9449-ed0af765224f" alt="Points" width="200">
-      <br><sub>— Indice de progression —</sub>
-    </td>
-    <td valign="top">
-      <ul>
-        <li><b>Rôle :</b> signaler l’activité de lecture</li>
-        <li><b>Sync :</b> calés sur le cycle du cercle</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## 4. Logs temps réel
-<table>
-  <tr>
-    <td width="200" valign="top">
-      <img src="https://img.shields.io/badge/Logs-UID%20•%20Techno%20•%20Statut-informational">
+      <img src="https://github.com/user-attachments/assets/9db8c56a-3834-4900-9f68-798207588518" alt="Logs temps réel" width="220">
       <br><sub>— Zone debug —</sub>
     </td>
     <td valign="top">
@@ -403,7 +383,7 @@
 
 ---
 
-## 5. Haptique / Son
+## 4. Haptique / Son
 <ul>
   <li><b>Start :</b> courte vibration</li>
   <li><b>Succès :</b> vibration + bip optionnel</li>
@@ -412,15 +392,25 @@
 
 ---
 
-## 6. Bouton Annuler
-<ul>
-  <li><b>Tap :</b> ferme l’overlay et stoppe l’écoute</li>
-  <li><b>Raccourci :</b> bouton retour Android accepté</li>
-</ul>
+## 5. Bouton Annuler
+<table>
+  <tr>
+    <td width="200" valign="top">
+      <img src="https://github.com/user-attachments/assets/d5f5d006-8c0e-41ee-8027-505e4672f0c9" alt="Annuler" width="200">
+      <br><sub>— Quitter l’overlay —</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Tap :</b> ferme l’overlay et stoppe l’écoute</li>
+        <li><b>Raccourci :</b> bouton retour Android accepté</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 7. Timeout / Erreurs
+## 6. Timeout / Erreurs
 <ul>
   <li><b>Timeout :</b> message “Aucun tag détecté” + <i>Réessayer</i></li>
   <li><b>Collision / erreur I/O :</b> affiche le code et propose diagnostic</li>
@@ -428,7 +418,7 @@
 
 ---
 
-## 8. Succès / Échec
+## 7. Succès / Échec
 <ul>
   <li><b>Succès :</b> navigation vers <code>tag/{uid}</code></li>
   <li><b>Échec :</b> rester sur l’overlay et proposer <i>Réessayer</i> / <i>Fermer</i></li>
