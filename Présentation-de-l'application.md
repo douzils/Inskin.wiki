@@ -1,5 +1,15 @@
+<!--
+=========================================================
+=                     WIKI — UI/UX NFC/RFID             =
+=  IMPORTANT: n'utiliser des # titres QUE pour les PAGES =
+=  afin que le sommaire GitHub n’affiche QUE les pages.  =
+=  Utilisez <div> / <b> / <table> pour les sous-parties. =
+=========================================================
+-->
+
 <!-- =========================================================
 =                        SOMMAIRE GLOBAL                     =
+=      Astuce : ces badges ne créent pas d'entrées TOC       =
 ========================================================= -->
 
 <p align="center">
@@ -27,45 +37,44 @@
 # Accueil (Home)
 
 <p align="center">
-  <a href="#accueil-home"><img src="https://img.shields.io/badge/Etat-Listening%20NFC%2FRFID-16a34a?style=for-the-badge"></a>
-  <a href="#accueil-home-actions"><img src="https://img.shields.io/badge/Actions-Scan%20•%20Emulate%20•%20Logs-2563eb?style=for-the-badge"></a>
-  <a href="#8-parametres--mode-hack"><img src="https://img.shields.io/badge/Mode-Normal%20%7C%20Hack-f97316?style=for-the-badge"></a>
+  <img src="https://img.shields.io/badge/Etat-Listening%20NFC%2FRFID-16a34a?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Actions-Scan%20%E2%80%A2%20Emulate%20%E2%80%A2%20Logs-2563eb?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Mode-Normal%20%7C%20Hack-f97316?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Point d’entrée : scanner un tag, accéder à **Flows**, **Historique**, **Tags**, **Émulation**, gérer un **périphérique externe**, ouvrir **Paramètres**.  
-> Écoute **NFC/RFID** en continu.
+> <b>🎯 Objectif.</b> Point d’entrée : scanner un tag, accéder à Flows, Historique, Tags, Émulation, gérer un périphérique externe, ouvrir Paramètres. Écoute <b>NFC/RFID</b> en continu.
 
-## Vue d’ensemble
+<div><b>Vue d’ensemble</b></div>
+
 <table>
   <thead>
     <tr>
-      <th></th><th>N°</th><th>Élément</th><th>Emplacement</th><th>Icône</th><th>Action (Tap)</th><th>Appui long</th>
+      <th></th><th>#</th><th>Élément</th><th>Emplacement</th><th>Icône</th><th>Tap</th><th>Long-press</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td rowspan="8" valign="top" align="center">
-        <img src="https://github.com/user-attachments/assets/a99f9811-f0fc-4a94-9991-d42d11b5caf5" alt="Accueil" width="260"><br>
+        <img src="https://github.com/user-attachments/assets/a99f9811-f0fc-4a94-9991-d42d11b5caf5" width="260"><br>
         <sub>— Aperçu de l’écran d’accueil —</sub>
       </td>
-      <td>1</td><td><a href="#page-flows"><strong>Flows</strong></a></td><td>Haut gauche</td><td>graphe</td><td><code>flows</code></td><td>Aide</td>
+      <td>1</td><td><a href="#page-flows"><b>Flows</b></a></td><td>Haut gauche</td><td>graphe</td><td><code>flows</code></td><td>Aide</td>
     </tr>
-    <tr><td>2</td><td><a href="#page-historique"><strong>Historique</strong></a></td><td>Haut droit</td><td>horloge</td><td><code>history</code></td><td>Aide</td></tr>
-    <tr><td>3</td><td><strong>Cercle central</strong></td><td>Centre</td><td>cercle</td><td><code>tags</code></td><td>Aide dirigée</td></tr>
-    <tr><td>4</td><td><strong>Texte “Scannez un Tag”</strong></td><td>Centre</td><td>texte</td><td>—</td><td>—</td></tr>
-    <tr><td>5</td><td><strong>4 points animés</strong></td><td>Centre</td><td>••••</td><td>—</td><td>—</td></tr>
-    <tr><td>6</td><td><strong>Périphérique externe</strong></td><td>Contextuel</td><td>carte</td><td><code>device/{id}</code></td><td>Aide L/E/diag</td></tr>
-    <tr><td>7</td><td><a href="#page-demulation"><strong>Émulation</strong></a></td><td>Bas gauche</td><td>puce</td><td><code>emulate</code></td><td>Aide HCE</td></tr>
-    <tr><td>8</td><td><a href="#page-parametres"><strong>Paramètres / Mode Hack</strong></a></td><td>Bas droit</td><td>engrenage</td><td><code>settings</code></td><td>Toggle Hack</td></tr>
+    <tr><td>2</td><td><a href="#page-historique"><b>Historique</b></a></td><td>Haut droit</td><td>horloge</td><td><code>history</code></td><td>Aide</td></tr>
+    <tr><td>3</td><td><b>Cercle central</b></td><td>Centre</td><td>cercle</td><td><code>tags</code></td><td>Aide dirigée</td></tr>
+    <tr><td>4</td><td><b>Texte “Scannez un Tag”</b></td><td>Centre</td><td>texte</td><td>—</td><td>—</td></tr>
+    <tr><td>5</td><td><b>4 points animés</b></td><td>Centre</td><td>••••</td><td>—</td><td>—</td></tr>
+    <tr><td>6</td><td><b>Périphérique externe</b></td><td>Contextuel</td><td>carte</td><td><code>device/{id}</code></td><td>Aide L/E/diag</td></tr>
+    <tr><td>7</td><td><a href="#page-demulation"><b>Émulation</b></a></td><td>Bas gauche</td><td>puce</td><td><code>emulate</code></td><td>Aide HCE</td></tr>
+    <tr><td>8</td><td><a href="#page-parametres"><b>Paramètres / Mode Hack</b></a></td><td>Bas droit</td><td>engrenage</td><td><code>settings</code></td><td>Toggle Hack</td></tr>
   </tbody>
 </table>
 
-### Périphérique externe — États
+<div><b>Périphérique externe — États</b></div>
 <table>
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/5377b745-5e6c-4ecd-a36a-a94304411630" width="110"><br><b>Prêt</b></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/e0c97abc-4887-4c92-983f-e7404aa49a1c" width="110"><br><b>Initialisation</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/e0c97abc-4887-4c92-983f-e7404aa49a1c" width="110"><br><b>Init</b></td>
     <td align="center"><img src="https://github.com/user-attachments/assets/c8f846d4-c686-4af4-8bc6-af04b2de729a" width="110"><br><b>Erreur</b></td>
   </tr>
   <tr>
@@ -74,6 +83,9 @@
     <td valign="top"><ul><li>Pastille : rouge</li><li>Réessayer + logs</li></ul></td>
   </tr>
 </table>
+
+> 💡 <b>Astuce.</b> Crée un flow vide puis active-le pour tester rapidement un scan.  
+> 🧠 <b>Fun fact.</b> NFC fonctionne à ~13,56 MHz ; portée typique &lt; 4 cm — parfait pour du <i>proximité = sécurité</i>.
 
 ---
 
@@ -84,12 +96,11 @@
   <img src="https://img.shields.io/badge/Etat-En%20attente%20de%20tag-64748b?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Afficher l’état **pré-scan** : cercle neutre, instruction, bouton **Annuler**.
+> <b>🎯 Objectif.</b> Pré-scan : cercle neutre, instruction claire, bouton <b>Annuler</b>.
 
-## Vue d’ensemble
+<div><b>Vue d’ensemble</b></div>
 <table>
-  <thead><tr><th></th><th>N°</th><th>Élément</th><th>Rôle</th><th>Comportement</th></tr></thead>
+  <thead><tr><th></th><th>#</th><th>Élément</th><th>Rôle</th><th>Comportement</th></tr></thead>
   <tbody>
     <tr>
       <td rowspan="3" align="center" valign="top">
@@ -103,6 +114,8 @@
   </tbody>
 </table>
 
+> 💬 <b>Tip.</b> Évite les coques magnétiques : elles absorbent le champ NFC.
+
 ---
 
 <a id="page-de-scan-en-cours"></a>
@@ -112,12 +125,11 @@
   <img src="https://img.shields.io/badge/Etat-Scan%20en%20cours-f59e0b?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Scanner un **tag NFC/RFID**, feedback visuel/haptique, **logs** temps réel, ouvrir **`tag/{uid}`** en succès.
+> <b>🎯 Objectif.</b> Scanner un tag, feedback visuel/haptique, logs temps réel, ouvrir <code>tag/{uid}</code> en succès.
 
-## Vue d’ensemble
+<div><b>Vue d’ensemble</b></div>
 <table>
-  <thead><tr><th></th><th>N°</th><th>Élément</th><th>Rôle</th><th>Comportement</th></tr></thead>
+  <thead><tr><th></th><th>#</th><th>Élément</th><th>Rôle</th><th>Comportement</th></tr></thead>
   <tbody>
     <tr>
       <td rowspan="7" valign="top" align="center">
@@ -129,11 +141,13 @@
     <tr><td>2</td><td><b>“Laissez le tag en place”</b></td><td>Instruction</td><td>Opacité 60 %</td></tr>
     <tr><td>3</td><td><b>Annuler</b></td><td>Quitter</td><td>Stop écoute</td></tr>
     <tr><td>4</td><td><b>Logs temps réel</b></td><td>Debug</td><td>UID, techno, erreurs</td></tr>
-    <tr><td>5</td><td><b>Haptique / Son</b></td><td>Feedback</td><td>Vibes/bip</td></tr>
-    <tr><td>6</td><td><b>Timeout / Erreurs</b></td><td>Sécurité</td><td>Message + retry</td></tr>
+    <tr><td>5</td><td><b>Haptique / Son</b></td><td>Feedback</td><td>Vibration / bip</td></tr>
+    <tr><td>6</td><td><b>Timeout / Erreurs</b></td><td>Sécurité</td><td>Message + Retry</td></tr>
     <tr><td>7</td><td><b>Succès / Échec</b></td><td>Sortie</td><td><code>tag/{uid}</code> ou fermer</td></tr>
   </tbody>
 </table>
+
+> 🛠️ <b>Debug pro.</b> Mode Hack = logs verbeux (ATQA/SAK, Rx/Tx) pour affiner la compatibilité.
 
 ---
 
@@ -146,15 +160,13 @@
   <img src="https://img.shields.io/badge/Accessibilit%C3%A9-Animations%20r%C3%A9duites%20%E2%80%A2%20Contrastes-6b7280?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Fiche d’un tag scanné : **infos techniques** + **actions rapides**.
+> <b>🎯 Objectif.</b> Fiche du tag scanné : infos techniques + actions rapides.
 
-## Vue d’ensemble
+<div><b>Vue d’ensemble</b></div>
+
 <table>
   <thead>
-    <tr>
-      <th></th><th>N°</th><th>Élément</th><th>Emplacement</th><th>Rôle</th>
-    </tr>
+    <tr><th></th><th>#</th><th>Élément</th><th>Zone</th><th>Rôle</th></tr>
   </thead>
   <tbody>
     <tr>
@@ -162,42 +174,49 @@
         <img src="https://github.com/user-attachments/assets/7136ba76-0fb1-4f9f-aa0c-717ddea58d62" width="260"><br>
         <sub>— Fiche Tag —</sub>
       </td>
-      <td>1</td><td>Retour</td><td>Haut gauche</td><td>Navigation</td>
+      <td>1</td><td>Retour</td><td>Haut g.</td><td>Navigation</td>
     </tr>
-    <tr><td>2</td><td>Historique</td><td>Haut droit</td><td>Trace</td></tr>
-    <tr><td>3</td><td>Type du tag</td><td>Haut centre</td><td>Info</td></tr>
-    <tr><td>4</td><td>Infos secteurs</td><td>Sous le type</td><td>Info</td></tr>
+    <tr><td>2</td><td>Historique</td><td>Haut d.</td><td>Trace</td></tr>
+    <tr><td>3</td><td>Type du tag</td><td>Haut</td><td>Info</td></tr>
+    <tr><td>4</td><td>Infos secteurs</td><td>Sous type</td><td>Info</td></tr>
     <tr><td>5</td><td>UID</td><td>Sous infos</td><td>Identité</td></tr>
-    <tr><td>6</td><td>Copier</td><td>Rang 1/4</td><td>Action</td></tr>
-    <tr><td>7</td><td>Émuler</td><td>Rang 2/4</td><td>Action</td></tr>
-    <tr><td>8</td><td>Formater</td><td>Rang 3/4</td><td>Action</td></tr>
-    <tr><td>9</td><td>Écrire</td><td>Rang 4/4</td><td>Action</td></tr>
+    <tr><td>6</td><td>Copier</td><td>Rang 1/4 (g)</td><td>Action</td></tr>
+    <tr><td>7</td><td>Émuler</td><td>Rang 2/4 (g)</td><td>Action</td></tr>
+    <tr><td>8</td><td>Formater</td><td>Rang 3/4 (d)</td><td>Action</td></tr>
+    <tr><td>9</td><td>Écrire</td><td>Rang 4/4 (d)</td><td>Action</td></tr>
     <tr><td>10</td><td>Cercle + icône</td><td>Centre</td><td>Visuel</td></tr>
-    <tr><td>11</td><td>Cadenas</td><td>Coin HD du cercle</td><td>Sécurité</td></tr>
-    <tr><td>12</td><td>Nom du tag</td><td>Sous le cercle</td><td>Info</td></tr>
-    <tr><td>13</td><td>Stockage utilisé</td><td>Sous le nom</td><td>Capacité</td></tr>
+    <tr><td>11</td><td>Cadenas</td><td>Coin HD</td><td>Sécurité</td></tr>
+    <tr><td>12</td><td>Nom du tag</td><td>Sous cercle</td><td>Info</td></tr>
+    <tr><td>13</td><td>Stockage utilisé</td><td>Sous nom</td><td>Capacité</td></tr>
     <tr><td>14</td><td>Barre de stockage</td><td>Sous #13</td><td>Capacité</td></tr>
-    <tr><td>15</td><td>Légende</td><td>Sous la barre</td><td>Capacité</td></tr>
+    <tr><td>15</td><td>Légende</td><td>Sous barre</td><td>Capacité</td></tr>
     <tr><td>16</td><td>Plus d’infos</td><td>Pied</td><td>Détails</td></tr>
     <tr><td>17</td><td>Chevron détail</td><td>Sous #16</td><td>Détails</td></tr>
   </tbody>
 </table>
 
-### Sécurité (cadenas)
+<div><b>🔐 Sécurité (cadenas)</b></div>
+
 | État | Icône & fond | Badges |
 |---|---|---|
-| Non sécurisé | Cadenas **ouvert**, fond **vert** | — |
-| Sécurisé | Cadenas **fermé**, fond **gris** | **R** lecture · **W** écriture |
-| Mot de passe connu | Fond **orange** | Selon protections |
+| Non sécurisé | Cadenas <b>ouvert</b>, fond <b>vert</b> | — |
+| Sécurisé | Cadenas <b>fermé</b>, fond <b>gris</b> | <b>R</b> lecture · <b>W</b> écriture |
+| Mot de passe connu | Fond <b>orange</b> | Selon protections |
 
-Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / Lecture / Écriture**, actions **Annuler / Valider**.  
-⚠️ Certaines protections sont **irréversibles** selon la techno.
+Popup : champs <b>MDP actuel / nouveau / confirmation</b>, options <b>Se souvenir / Lecture / Écriture</b>, actions <b>Annuler / Valider</b>.  
+⚠️ Certaines protections sont <b>irréversibles</b> selon la techno.
 
-### Stockage & visualisation
-- Alternance **bits ↔ blocs ↔ %** (tap).
-- Barre segmentée : Système · Sécurité · Données · Libre.
+<div><b>💾 Stockage & visualisation</b></div>
+<ul>
+  <li>Alternance <b>bits ↔ blocs ↔ %</b> (tap).</li>
+  <li>Barre segmentée : Système · Sécurité · Données · Libre.</li>
+</ul>
+
+> 💡 <b>Astuce UX.</b> Emulation <b>ON</b> → anneau <b>vert pointillé</b> autour du cercle. Tap à nouveau → <b>OFF</b>.  
+> 🧬 <b>Fun fact.</b> Des implants NFC (ex. NTAG216) offrent ~888 octets — assez pour une carte de visite 👋.
 
 ---
+
 <a id="page-de-tag-detail"></a>
 # Page de Tag (Détails)
 
@@ -206,29 +225,48 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Interactions-Copie%20%E2%80%A2%20Aide%20%E2%80%A2%20Plein%20%C3%A9cran-0ea5e9?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Vue **détaillée** structurée en catégories repliables. Interactions : **tap** = copie · **long-press (nom)** = aide globale · **long-press (valeur)** = aide contextuelle · **plein écran** (hex/cartes).
+> <b>🎯 Objectif.</b> Vue détaillée en catégories repliables. Interactions : <b>tap</b>=copie · <b>long-press (nom)</b>=aide globale · <b>long-press (valeur)</b>=aide contextuelle · <b>plein écran</b> (hex/cartes).
 
-## En-tête
+<div><b>Vue d’ensemble</b></div>
+<table>
+  <tr>
+    <td width="280" align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/d3f4f1e5-e632-4e20-b4d7-e05bc44ed4c2" width="240"><br>
+      <sub>— Détails du Tag —</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Haut</b> : Icône • Nom (tap=copy, long=rename) • Stockage (tap=unités)</li>
+        <li><b>Centre</b> : Sections repliables (Mémoire, NDEF, Sécurité, etc.)</li>
+        <li><b>Bas</b> : Données brutes (plein écran), Périphérique, Journal</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
+<div><b>En-tête</b></div>
+<pre>
+Icône  |  <b>Nom du tag</b> (tap=copy, long-press=rename)
+       |  Stockage: <b>USED/TOTAL</b> (tap = bits/blocs/%, long-press = aide unités)
+</pre>
 
-## Catégories (repliables)
-- **Identification & métadonnées** : Famille/Type/Rév., UID, Fab/Batch/Date.  
-- **Protocole & radio** : ATQA/SAK/ISO, anti-collision, frame size.  
-- **Mémoire & structure** : Secteurs/Blocs, carte mémoire (plein écran).  
-- **NDEF** : TLV, CC, records (URI, Text, MIME…), preview/export.  
-- **Sécurité & ACL** : Clés/Password/ACL, états R/W, popup sécurité.  
-- **Authenticité & intégrité** : Signatures, compteurs, randoms.  
-- **Compteurs & diag** : lectures/écritures récentes, erreurs.  
-- **Spécifique famille** : Value blocks (Classic), SUN (NTAG)…  
-- **Données brutes** : Hex dump (plein écran, colorisation).  
-- **Périphérique externe** : état, firmware, journaux.  
-- **Journal de lecture** : timeline, filtres, export.
+<div><b>Catégories (repliables)</b></div>
+<ul>
+  <li><b>Identification & métadonnées</b> : Famille/Type/Rév., UID, Fab/Batch/Date.</li>
+  <li><b>Protocole & radio</b> : ATQA/SAK/ISO, anti-collision, frame size.</li>
+  <li><b>Mémoire & structure</b> : Secteurs/Blocs, carte mémoire (plein écran).</li>
+  <li><b>NDEF</b> : TLV, CC, records (URI, Text, MIME…), preview/export.</li>
+  <li><b>Sécurité & ACL</b> : Clés/Password/ACL, états R/W, popup sécurité.</li>
+  <li><b>Authenticité & intégrité</b> : Signatures, compteurs, randoms.</li>
+  <li><b>Compteurs & diag</b> : lectures/écritures récentes, erreurs.</li>
+  <li><b>Spécifique famille</b> : Value blocks (Classic), SUN (NTAG)…</li>
+  <li><b>Données brutes</b> : Hex dump (plein écran, colorisation).</li>
+  <li><b>Périphérique externe</b> : état, firmware, journaux.</li>
+  <li><b>Journal de lecture</b> : timeline, filtres, export.</li>
+</ul>
 
-## Exemple : MIFARE Classic
-- Type → copie **MIFARE Classic 1K**.  
-- Long-press Type → fiche : secteurs/blocs, clés A/B, access bits, value blocks…  
-- Long-press valeur → contexte : *16 secteurs, 64 blocs, S0..S3 par défaut, S15 RO…*
+> 🧪 <b>Exemple MIFARE Classic.</b>  
+> Type → copie <b>MIFARE Classic 1K</b> · Long-press Type → fiche (secteurs/blocs, clés A/B, access bits…) · Long-press valeur → <i>16 secteurs, 64 blocs, S0..S3 par défaut, S15 RO</i>.
 
 ---
 
@@ -240,23 +278,42 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Action-ON%20%2F%20OFF-0ea5e9?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Émuler un tag (HCE) à partir d’un contenu défini.
+> <b>🎯 Objectif.</b> Émuler un tag (HCE) à partir d’un contenu défini.
 
-## Vue d’ensemble
+<div><b>Vue d’ensemble</b></div>
 <table>
-  <thead><tr><th>N°</th><th>Élément</th><th>Rôle</th></tr></thead>
-  <tbody>
-    <tr><td>1</td><td>Chevron Retour</td><td>Navigation</td></tr>
-    <tr><td>2</td><td>Historique</td><td>Logs</td></tr>
-    <tr><td>3</td><td>Cercle + Logo</td><td>Visuel d’état (anneau vert pointillé = ON)</td></tr>
-    <tr><td>4</td><td>Nom du Tag</td><td>Identification</td></tr>
-    <tr><td>5</td><td>Type du Tag</td><td>Caractéristiques</td></tr>
-    <tr><td>6</td><td>Information secteur</td><td>Zones/secteurs</td></tr>
-    <tr><td>7</td><td>UID</td><td>Identité</td></tr>
-    <tr><td>8</td><td>Contenu d’émulation</td><td>Données émulées</td></tr>
-  </tbody>
+  <tr>
+    <td width="280" align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/b25e9613-3c16-408f-97ac-aacbf5e3e7c9" width="240"><br>
+      <sub>— Écran d’émulation —</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Haut</b> : Retour • Historique</li>
+        <li><b>Centre</b> : Cercle + Logo (anneau vert pointillé = <b>ON</b>)</li>
+        <li><b>Bas</b> : Nom, Type, Secteurs, UID, Contenu d’émulation</li>
+      </ul>
+      <br>
+      <div><i>Éléments — repères</i></div>
+      <table>
+        <thead><tr><th>#</th><th>Élément</th><th>Rôle</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Chevron Retour</td><td>Navigation</td></tr>
+          <tr><td>2</td><td>Historique</td><td>Logs</td></tr>
+          <tr><td>3</td><td>Cercle + Logo</td><td>Visuel (ON/OFF)</td></tr>
+          <tr><td>4</td><td>Nom du Tag</td><td>Identification</td></tr>
+          <tr><td>5</td><td>Type du Tag</td><td>Caractéristiques</td></tr>
+          <tr><td>6</td><td>Information secteur</td><td>Zones/secteurs</td></tr>
+          <tr><td>7</td><td>UID</td><td>Identité</td></tr>
+          <tr><td>8</td><td>Contenu d’émulation</td><td>Données émulées</td></tr>
+        </tbody>
+      </table>
+    </td>
+  </tr>
 </table>
+
+> 🔧 <b>Compat. Android.</b> HCE dépend de l’OS et du matériel (antenne, firmware).  
+> 🛰️ <b>Fun fact.</b> L’émulation ne peut pas “changer” l’UID matériel des cartes en lecture-seule.
 
 ---
 
@@ -268,19 +325,38 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Actions-Ajouter%20%E2%80%A2%20%C3%89crire-ef4444?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Composer le contenu puis **écrire** sur le tag.
+> <b>🎯 Objectif.</b> Composer le contenu puis <b>écrire</b> sur le tag.
 
-## Vue d’ensemble
+<div><b>Vue d’ensemble</b></div>
 <table>
-  <thead><tr><th>N°</th><th>Élément</th><th>Rôle</th></tr></thead>
-  <tbody>
-    <tr><td>1</td><td>Résumé</td><td>Contexte/aperçu</td></tr>
-    <tr><td>2</td><td>Contenu du tag</td><td>Données à écrire (NDEF/RAW)</td></tr>
-    <tr><td>3</td><td>Ajouter une donnée</td><td>Gabarits : URI, Texte, MIME…</td></tr>
-    <tr><td>4</td><td>Écrire le badge</td><td>Exécution + feedback + logs</td></tr>
-  </tbody>
+  <tr>
+    <td width="280" align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/7bbe91fa-a1b1-4626-9656-549dd3d3179e" width="240"><br>
+      <sub>— Écrire sur le tag —</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Haut</b> : Résumé (type, capacité, sécurité)</li>
+        <li><b>Centre</b> : Constructeur de contenu (NDEF/RAW)</li>
+        <li><b>Bas</b> : Ajouter une donnée • Bouton <b>Écrire le badge</b></li>
+      </ul>
+      <br>
+      <div><i>Éléments — repères</i></div>
+      <table>
+        <thead><tr><th>#</th><th>Élément</th><th>Rôle</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Résumé</td><td>Contexte/aperçu</td></tr>
+          <tr><td>2</td><td>Contenu du tag</td><td>Données à écrire (NDEF/RAW)</td></tr>
+          <tr><td>3</td><td>Ajouter une donnée</td><td>Gabarits : URI, Texte, MIME…</td></tr>
+          <tr><td>4</td><td>Écrire le badge</td><td>Exécution + feedback + logs</td></tr>
+        </tbody>
+      </table>
+    </td>
+  </tr>
 </table>
+
+> ✅ <b>Bon réflexe.</b> Avant d’écrire : sauvegarde un dump (hex) → rollback facile.  
+> 🧩 <b>Lien utile.</b> Spéc. NDEF (NFC Forum) : https://nfc-forum.org/our-work/specifications-and-application-documents/
 
 ---
 
@@ -292,18 +368,23 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Filtres-Type%20%E2%80%A2%20Date%20%E2%80%A2%20UID-334155?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Consulter **lectures/écritures** récentes, filtrer, rechercher, exporter.
+> <b>🎯 Objectif.</b> Consulter lectures/écritures récentes, filtrer, rechercher, exporter.
 
-## Liste & filtres
-- **Chips** : `type:read` · `type:write` · `uid:XXXX` · `device:external`.  
-- **Recherche** (UID, type, texte).  
-- **Cartes de log** : heure, action, résultat, UID (tap=copy), techno, durée, erreurs.  
-- **Actions** : exporter (CSV/JSON), effacer filtres, partager entrée.
+<div><b>Vue d’ensemble</b></div>
+<ul>
+  <li>Chips : <code>type:read</code> · <code>type:write</code> · <code>uid:XXXX</code> · <code>device:external</code></li>
+  <li>Recherche (UID, type, texte)</li>
+  <li>Cartes log : heure, action, résultat, UID (tap=copy), techno, durée, erreurs</li>
+  <li>Actions : export CSV/JSON, effacer filtres, partager entrée</li>
+</ul>
 
-## Détails d’une entrée
-- En-tête : action, statut, timestamp.  
-- Corps : paramètres radio, NDEF (diff), hexdiff (si écriture), source (téléphone/proxmark), lien **tag/{uid}**.
+<div><b>Détail d’une entrée</b></div>
+<ul>
+  <li>En-tête : action, statut, timestamp</li>
+  <li>Corps : radio params, NDEF (diff), hexdiff (si écriture), source (téléphone/proxmark), lien <code>tag/{uid}</code></li>
+</ul>
+
+> 📎 <b>Lien utile.</b> Proxmark3 docs : https://github.com/RfidResearchGroup/proxmark3/wiki
 
 ---
 
@@ -315,17 +396,17 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Actions-Cr%C3%A9er%20%E2%80%A2%20Dupliquer%20%E2%80%A2%20Activer-0ea5e9?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Gérer les **workflows** : liste, états, activation rapide.
+> <b>🎯 Objectif.</b> Gérer les workflows : liste, états, activation rapide.
 
-## Liste
+<div><b>Vue d’ensemble</b></div>
+
 | Nom | État | Déclencheur | Dernier run | Actions |
 |---|---|---|---|---|
 | Flow A | Actif | Scan tag | 12:42 | ▶ Activer · ✎ Éditer · ⧉ Dupliquer |
 | Flow B | Inactif | Bouton | — | ▶ Activer · ✎ Éditer · ⧉ Dupliquer |
 
-- Tap = ouvrir l’éditeur.  
-- Long-press = aide / aperçu YAML.
+> 💡 <b>Tip.</b> Long-press = aperçu YAML / aide.  
+> 🤖 <b>Fun fact.</b> Un flow bien pensé réduit 80 % des taps lors d’une campagne d’écritures NDEF.
 
 ---
 
@@ -336,18 +417,23 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Mode-Assistant%20%2F%20Avanc%C3%A9-14b8a6?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Créer/éditer un flow via **assistant** (pas-à-pas) ou **éditeur** (avancé).
+> <b>🎯 Objectif.</b> Créer/éditer un flow via assistant (pas-à-pas) ou éditeur (avancé).
 
-## Assistant (pas-à-pas)
-1. **Déclencheur** : scan, bouton, timer, webhooks.  
-2. **Conditions** : type de tag, UID, contenu, appareil.  
-3. **Actions** : copier, écrire, émuler, exporter, HTTP, script.  
-4. **Résumé** : validation, nommage, **Activer**.
+<div><b>Vue d’ensemble</b></div>
+<ol>
+  <li><b>Déclencheur</b> : scan, bouton, timer, webhooks</li>
+  <li><b>Conditions</b> : type, UID, contenu, appareil</li>
+  <li><b>Actions</b> : copier, écrire, émuler, exporter, HTTP, script</li>
+  <li><b>Résumé</b> : validation, nommage, <b>Activer</b></li>
+</ol>
 
-## Éditeur avancé
-- Blocs If/Else, mapping des champs, variables (UID, ATQA/SAK, payload).  
-- **Test à blanc**, console, versioning & rollback.
+<div><b>Éditeur avancé</b></div>
+<ul>
+  <li>Blocs If/Else, mapping, variables (UID, ATQA/SAK, payload)</li>
+  <li>Test à blanc, console, versioning & rollback</li>
+</ul>
+
+> 🧰 <b>Astuce.</b> Versionne tes flows : un tag = un pipeline reproductible.
 
 ---
 
@@ -358,13 +444,16 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Contenu-Tags%20%E2%80%A2%20Profils%20%E2%80%A2%20Mod%C3%A8les-16a34a?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Référentiel : **tags enregistrés**, **modèles NDEF**, **profils d’émulation**.
+> <b>🎯 Objectif.</b> Référentiel : tags enregistrés, modèles NDEF, profils d’émulation.
 
-## Sections
-- **Tags enregistrés** : grille/liste, recherche par nom/UID/type, tri date/usage.  
-- **Modèles NDEF** : URI, Texte, VCard, Wi-Fi, App… (tap = préremplir écriture).  
-- **Profils d’émulation** : UID+payloads sauvegardés (ON/OFF rapide).
+<div><b>Vue d’ensemble</b></div>
+<ul>
+  <li><b>Tags enregistrés</b> : grille/liste, recherche nom/UID/type, tri date/usage</li>
+  <li><b>Modèles NDEF</b> : URI, Texte, VCard, Wi-Fi, App… (tap = préremplir écriture)</li>
+  <li><b>Profils d’émulation</b> : UID+payloads sauvegardés (ON/OFF rapide)</li>
+</ul>
+
+> 🧷 <b>Lien utile.</b> NDEF Records (URI/Text…) — guide Android : https://developer.android.com/guide/topics/connectivity/nfc/nfc#ndef
 
 ---
 
@@ -376,15 +465,18 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Mode-Lire%20%E2%80%A2%20%C3%89crire%20%E2%80%A2%20Sniffer-ef4444?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Piloter un **Proxmark** : connexion, commandes, scripts, logs.
+> <b>🎯 Objectif.</b> Piloter un Proxmark : connexion, commandes, scripts, logs.
 
-## Panneaux
-- **Connexion** : port, baud, firmware, test.  
-- **Console** : exécuter commandes, historique, presets.  
-- **Scripts** : lancer/arrêter, paramètres, sortie.  
-- **Logs** : temps réel, niveaux (info/debug), export.  
-- **Sécurité** : avertissements (risques d’écriture), confirmations.
+<div><b>Vue d’ensemble</b></div>
+<ul>
+  <li><b>Connexion</b> : port, baud, firmware, test</li>
+  <li><b>Console</b> : exécuter commandes, historique, presets</li>
+  <li><b>Scripts</b> : lancer/arrêter, paramètres, sortie</li>
+  <li><b>Logs</b> : temps réel, niveaux (info/debug), export</li>
+  <li><b>Sécurité</b> : avertissements (risques d’écriture), confirmations</li>
+</ul>
+
+> 🧯 <b>Attention.</b> Certaines commandes écrivent <i>irréversiblement</i>. Toujours <b>dumpez</b> avant test.
 
 ---
 
@@ -395,20 +487,26 @@ Popup : champs **MDP actuel / nouveau / confirmation**, options **Se souvenir / 
   <img src="https://img.shields.io/badge/Cat%C3%A9gories-G%C3%A9n%C3%A9ral%20%E2%80%A2%20NFC%20%E2%80%A2%20%C3%89mulation%20%E2%80%A2%20P%C3%A9riph%C3%A9riques%20%E2%80%A2%20Journal-64748b?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Régler l’app : **NFC**, **émulation**, **périphériques**, **journal**, **accessibilité**.
+> <b>🎯 Objectif.</b> Régler l’app : NFC, émulation, périphériques, journal, accessibilité.
 
-## Rubriques
-- **Général** : langue, thème, numérisation auto, mode **Hack** (toggle + snackbar).  
-- **NFC** : écoute continue, vibrations/sons, collisions, timeouts.  
-- **Émulation (HCE)** : compatibilité, UID dynamique/fixe, profils par défaut.  
-- **Périphériques** : gestion, firmware, autorisations.  
-- **Journal & télémétrie** : niveau de logs, anonymisation, export auto.  
-- **Accessibilité** : réduire animations, contrastes, TalkBack labels.  
+<div><b>Vue d’ensemble</b></div>
+<ul>
+  <li><b>Général</b> : langue, thème, numérisation auto, mode <b>Hack</b> (toggle + snackbar)</li>
+  <li><b>NFC</b> : écoute continue, vibrations/sons, collisions, timeouts</li>
+  <li><b>Émulation (HCE)</b> : compatibilité, UID dynamique/fixe, profil par défaut</li>
+  <li><b>Périphériques</b> : gestion, firmware, autorisations</li>
+  <li><b>Journal & télémétrie</b> : niveau logs, anonymisation, export auto</li>
+  <li><b>Accessibilité</b> : réduire animations, contrastes, TalkBack labels</li>
+</ul>
+
+> 🔗 <b>Ressources utiles.</b>  
+> • Android HCE : https://developer.android.com/guide/topics/connectivity/nfc/hce  
+> • NFC Forum (spécifications) : https://nfc-forum.org/our-work/specifications-and-application-documents/  
+> • MFRC522 (Arduino) : https://github.com/miguelbalboa/rfid
 
 ---
 
 <p align="center">
-  <sub>© Projet NFC/RFID • Wiki UI/UX & interactions • Compatible GitHub Wiki</sub>
+  <sub>💚 Merci ! — Wiki “lecture rapide”, accessible, et prêt à printer en PDF.</sub><br>
+  <sub>✍️ Contribuez : PR bienvenues (captures, traductions, exemples) • © Projet NFC/RFID</sub>
 </p>
-
