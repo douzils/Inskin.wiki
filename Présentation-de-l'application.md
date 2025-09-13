@@ -18,8 +18,8 @@
 - [Accueil (Home)](#accueil-home) → [Vue d’ensemble](#vue-densemble) • [Flows](#1-flows) • [Historique](#2-historique) • [Cercle](#3-cercle-central-scan) • [Texte](#4-texte-scannez-un-tag) • [Points](#5-4-points-animes) • [Périphérique](#6-peripherique-externe) • [Émulation](#7-emulation) • [Paramètres](#8-parametres--mode-hack)
 - [Attente de scan](#page-dattente-de-scan) → [Vue d’ensemble](#vue-densemble-attente) • [Cercle](#a1-cercle-attente) • [Texte](#a2-texte-scan) • [Annuler](#a3-annuler)
 - [Scan en cours](#page-de-scan-en-cours) → [Vue d’ensemble](#vue-densemble-scan) • [Cercle](#1-cercle-de-scan) • [Laissez le tag](#2-texte-laissez-le-tag-en-place) • [Annuler](#3-bouton-annuler) • [Logs](#4-logs-temps-reel) • [Haptique](#5-haptique--son) • [Timeout](#6-timeout--erreurs) • [Succès/Échec](#7-succes--echec)
-- [Page du Tag](#page-du-tag) → Items #1–#16
-- [Page de Tag (Détail)](#page-de-tag-detail) → Résumé • Catégorie • Informations
+- [Page du Tag](#page-du-tag) → Vue d’ensemble • Layout & éléments • Détails des 17 éléments • Sécurité • Stockage • États • A11y • Télémétrie • Critères • Routes • Galerie
+- [Page de Tag (Détail)](#page-de-tag-detail) → En-tête • Catégories • Exemple • DoD • Routes • Visuels
 - [Page d’émulation](#page-demulation) → Items #1–#8
 - [Page d’écriture](#page-decriture) → Items #1–#4
 </details>
@@ -398,165 +398,520 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Etat-Tag%20charg%C3%A9-22c55e?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Actions-%C3%89muler%20%7C%20Copier%20%7C%20%C3%89crire-0ea5e9?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Actions-Copier%20%E2%80%A2%20%C3%89muler%20%E2%80%A2%20Formater%20%E2%80%A2%20%C3%89crire-0ea5e9?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Accessibilit%C3%A9-Animations%20r%C3%A9duites%20%E2%80%A2%20Contrastes-6b7280?style=for-the-badge">
 </p>
 
-> ### 🎯 Objectif  
-> Présenter la fiche d’un tag lu : identité, stockage, actions rapides.
+<sub>Tom Bigot edited this page last week · 1 revision</sub>
 
-**Sommaire rapide :** [Vue d’ensemble](#tag-vue) • Items #1–#16 (Retour • Historique • Type • Secteur • UID • Émuler • Formater • Copier • Écrire • Protection • Cercle+Logo • Nom • Stockage • Barre • Légende • Plus d’info)
+> ### 🎯 Objectif  
+> Page centrée sur un tag scanné : **infos techniques** + **actions rapides** (copier, émuler, formater, écrire) + **navigation** (historique, liste, détail).  
+> Respecte les préférences d’**accessibilité** (réduction d’animations, contrastes).
+
+> **Important :** cette page comporte **17 éléments interactifs**.
+
+**Sommaire local :** [Vue d’ensemble](#tag-vue) • [Layout & éléments](#page-du-tag-layout) • [Détails des 17 éléments](#details-17) • [Sécurité](#tag-security) • [Stockage](#tag-storage) • [États](#tag-states) • [A11y](#tag-a11y) • [Télémétrie](#tag-telemetry) • [Critères](#tag-acceptance) • [Routes](#tag-routes) • [Galerie](#tag-gallery)
 
 ---
 
-## <a id="tag-vue"></a>Vue d’ensemble
+## <a id="tag-vue"></a>🗺️ Vue d’ensemble (visuel + numérotation)
+
 <table>
-  <thead><tr><th></th><th>N°</th><th>Élément</th><th>Rôle</th><th>Action</th></tr></thead>
+  <thead>
+    <tr>
+      <th></th><th>N°</th><th>Élément</th><th>Emplacement</th><th>Rôle</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <td rowspan="16" align="center" valign="top">
-        <img src="https://github.com/user-attachments/assets/7136ba76-0fb1-4f9f-aa0c-717ddea58d62" alt="Tag - Vue d’ensemble" width="240"><br>
+      <td rowspan="17" align="center" valign="top">
+        <img src="https://github.com/user-attachments/assets/7136ba76-0fb1-4f9f-aa0c-717ddea58d62" alt="Tag - Vue d’ensemble" width="260"><br>
         <sub>— Fiche Tag —</sub>
       </td>
-      <td>1</td><td><a href="#t1"><b>Chevron Retour</b></a></td><td>Navigation</td><td>Retour</td>
+      <td>1</td><td><b>Retour</b></td><td>Haut gauche</td><td>Navigation</td>
     </tr>
-    <tr><td>2</td><td><a href="#t2"><b>Historique</b></a></td><td>Trace</td><td>Ouvre logs</td></tr>
-    <tr><td>3</td><td><a href="#t3"><b>Type du Tag</b></a></td><td>Info</td><td>—</td></tr>
-    <tr><td>4</td><td><a href="#t4"><b>Information secteur</b></a></td><td>Info</td><td>—</td></tr>
-    <tr><td>5</td><td><a href="#t5"><b>UID</b></a></td><td>Identité</td><td>Copier UID</td></tr>
-    <tr><td>6</td><td><a href="#t6"><b>Bouton émulation</b></a></td><td>Action</td><td>→ Émulation</td></tr>
-    <tr><td>7</td><td><a href="#t7"><b>Bouton Formatage</b></a></td><td>Action</td><td>Formater</td></tr>
-    <tr><td>8</td><td><a href="#t8"><b>Bouton Copier</b></a></td><td>Action</td><td>Cloner</td></tr>
-    <tr><td>9</td><td><a href="#t9"><b>Bouton Écrire</b></a></td><td>Action</td><td>Écriture</td></tr>
-    <tr><td>10</td><td><a href="#t10"><b>Cadenas</b></a></td><td>État</td><td>Protection</td></tr>
-    <tr><td>11</td><td><a href="#t11"><b>Cercle + Logo</b></a></td><td>Visuel</td><td>—</td></tr>
-    <tr><td>12</td><td><a href="#t12"><b>Nom du Tag</b></a></td><td>Info</td><td>Renommer</td></tr>
-    <tr><td>13</td><td><a href="#t13"><b>Stockage utilisé</b></a></td><td>Capacité</td><td>—</td></tr>
-    <tr><td>14</td><td><a href="#t14"><b>Barre de stockage</b></a></td><td>Capacité</td><td>—</td></tr>
-    <tr><td>15</td><td><a href="#t15"><b>Légende stockage</b></a></td><td>Capacité</td><td>—</td></tr>
-    <tr><td>16</td><td><a href="#t16"><b>Plus d’information</b></a></td><td>Détails</td><td>Déplier</td></tr>
+    <tr><td>2</td><td><b>Historique</b></td><td>Haut droit</td><td>Trace</td></tr>
+    <tr><td>3</td><td><b>Type du tag</b></td><td>Haut centre</td><td>Info</td></tr>
+    <tr><td>4</td><td><b>Infos secteurs</b></td><td>Sous le type</td><td>Info</td></tr>
+    <tr><td>5</td><td><b>UID</b></td><td>Sous infos</td><td>Identité</td></tr>
+    <tr><td>6</td><td><b>Copier</b></td><td>Rang 1/4 (gauche)</td><td>Action</td></tr>
+    <tr><td>7</td><td><b>Émuler</b></td><td>Rang 2/4 (gauche)</td><td>Action</td></tr>
+    <tr><td>8</td><td><b>Formater</b></td><td>Rang 3/4 (droite)</td><td>Action</td></tr>
+    <tr><td>9</td><td><b>Écrire</b></td><td>Rang 4/4 (droite)</td><td>Action</td></tr>
+    <tr><td>10</td><td><b>Cercle + icône</b></td><td>Centre</td><td>Visuel</td></tr>
+    <tr><td>11</td><td><b>Cadenas</b></td><td>Coin HD du cercle</td><td>Sécurité</td></tr>
+    <tr><td>12</td><td><b>Nom du tag</b></td><td>Sous le cercle</td><td>Info</td></tr>
+    <tr><td>13</td><td><b>Stockage utilisé</b></td><td>Sous le nom</td><td>Capacité</td></tr>
+    <tr><td>14</td><td><b>Barre de stockage</b></td><td>Sous #13</td><td>Capacité</td></tr>
+    <tr><td>15</td><td><b>Légende</b></td><td>Sous la barre</td><td>Capacité</td></tr>
+    <tr><td>16</td><td><b>Plus d’infos</b></td><td>Pied de page</td><td>Détails</td></tr>
+    <tr><td>17</td><td><b>Chevron détail</b></td><td>Sous #16</td><td>Détails</td></tr>
   </tbody>
 </table>
 
-<!-- Items (1–16) -->
-### <a id="t1"></a>1. Chevron Retour
-<img src="https://github.com/user-attachments/assets/63e62d69-ca33-4791-b759-24d755dd899a" alt="Retour" width="90">
-
-### <a id="t2"></a>2. Historique
-<img src="https://github.com/user-attachments/assets/0d70455a-062b-4eed-a3e4-cd764f2e887e" alt="Historique" width="90">
-
-### <a id="t3"></a>3. Type du Tag
-<img src="https://github.com/user-attachments/assets/5255f4a7-4106-44ef-bb18-fb9f68aed6da" alt="Type de tag" width="480">
-
-### <a id="t4"></a>4. Information secteur
-<img src="https://github.com/user-attachments/assets/282e19a7-9f8e-48f2-bab6-6191a22e80cd" alt="Information secteur" width="360">
-
-### <a id="t5"></a>5. UID
-<img src="https://github.com/user-attachments/assets/00179080-82a9-4089-b7f7-d5861905c001" alt="UID du tag" width="300">
-
-### <a id="t6"></a>6. Bouton émulation
-<img src="https://github.com/user-attachments/assets/a7fab743-7e52-4e36-9ab7-fe1104f06b24" alt="Bouton émulation" width="180">
-
-### <a id="t7"></a>7. Bouton Formatage
-<img src="https://github.com/user-attachments/assets/347f4d5c-23e7-4040-9071-aeec6a2d784c" alt="Bouton formatage" width="170">
-
-### <a id="t8"></a>8. Bouton Copier le tag
-<img src="https://github.com/user-attachments/assets/e688c838-0ec1-464a-a3d8-de97e3320d54" alt="Bouton copier" width="170">
-
-### <a id="t9"></a>9. Bouton Écrire
-<img src="https://github.com/user-attachments/assets/1f795937-49a0-4da8-9761-3a416b4f4966" alt="Bouton écrire" width="170">
-
-### <a id="t10"></a>10. Cadenas de protection
-<img src="https://github.com/user-attachments/assets/75d0001b-60b2-4669-8f5c-9b35df414607" alt="Cadenas de protection" width="120">
-
-### <a id="t11"></a>11. Cercle Central + Logo
-<img src="https://github.com/user-attachments/assets/2070fb4f-a37b-4aaa-8c34-c002cf64e014" alt="Cercle + Logo" width="260">
-
-### <a id="t12"></a>12. Nom du Tag
-<img src="https://github.com/user-attachments/assets/f41b3191-17da-4a70-bf52-9fc6bb8aba5c" alt="Nom du tag" width="360">
-
-### <a id="t13"></a>13. Stockage utilisé
-<img src="https://github.com/user-attachments/assets/5546b1e9-8797-48e4-aceb-44f00d3133bd" alt="Stockage utilisé" width="300">
-
-### <a id="t14"></a>14. Barre de Stockage
-<img src="https://github.com/user-attachments/assets/ffeaf573-56f2-42cd-8f8e-a9c85bcece8e" alt="Barre de stockage" width="520">
-
-### <a id="t15"></a>15. Légende Stockage
-<img src="https://github.com/user-attachments/assets/8af21b08-d58a-4084-897d-6261fc953173" alt="Légende du stockage" width="460">
-
-### <a id="t16"></a>16. Plus d’information
-<img src="https://github.com/user-attachments/assets/a17c68cc-dbd8-46ab-8c0b-586c1b6bdf31" alt="Plus d’information" width="380">
-<br>
-<img src="https://github.com/user-attachments/assets/9188366b-a9c1-42bc-bd5f-474b483e069f" alt="Chevron plus d’information" width="110">
+**Zones :**  
+**Haut** — Retour · Historique · Type · Infos secteurs · UID  
+**Centre** — Cercle + icône (custom) + Cadenas (sécurité)  
+**Bas** — Nom · Stockage utilisé · Barre + Légende · Plus d’infos → Chevron (détail)
 
 ---
 
-<p align="center">
-  <a href="#page-du-tag">⬆️ Haut</a> • <a href="#tag-vue">Résumé</a>
-</p>
+## <a id="page-du-tag-layout"></a>🎛️ Layout & éléments — Résumé express
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th><th>Élément</th><th>Icône/Visuel</th><th>Tap (court)</th><th>Long-press (aide)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Retour</td><td>Cheron ◀</td><td>Accueil</td><td>—</td></tr>
+    <tr><td>2</td><td>Historique</td><td>Horloge</td><td><code>history</code></td><td>Infobulle (bas)</td></tr>
+    <tr><td>3</td><td>Type du tag</td><td>Libellé type</td><td>Copie du type</td><td>Aide “type”</td></tr>
+    <tr><td>4</td><td>Infos secteurs</td><td>#secteurs/#blocs</td><td>Copie</td><td>Structure & cas</td></tr>
+    <tr><td>5</td><td>UID</td><td>UID formaté</td><td>Copie UID</td><td>“Qu’est-ce qu’un UID ?”</td></tr>
+    <tr><td>6</td><td>Copier</td><td>Icône copie</td><td>Attente de scan (clone)</td><td>Limites</td></tr>
+    <tr><td>7</td><td>Émuler</td><td>Puce</td><td>ON/OFF émulation</td><td>HCE & limites</td></tr>
+    <tr><td>8</td><td>Formater</td><td>Gomme/Disque</td><td>Attente + confirmation</td><td>Portée/Risques</td></tr>
+    <tr><td>9</td><td>Écrire</td><td>Stylo</td><td>Page d’écriture</td><td>Gabarits/Encodage</td></tr>
+    <tr><td>10</td><td>Cercle + icône</td><td>Antenne NFC</td><td>Liste des tags</td><td>Picker d’icônes</td></tr>
+    <tr><td>11</td><td>Cadenas</td><td>R/W + couleurs</td><td>Popup sécurité</td><td>Protections</td></tr>
+    <tr><td>12</td><td>Nom du tag</td><td>Texte</td><td>Copie</td><td>Renommer</td></tr>
+    <tr><td>13</td><td>Stockage utilisé</td><td>utilisé/total</td><td>Bits↔Blocs↔%</td><td>Unités</td></tr>
+    <tr><td>14</td><td>Barre de stockage</td><td>Segments colorés</td><td>Détail/Simplifier</td><td>Vue brute</td></tr>
+    <tr><td>15</td><td>Légende</td><td>Pastilles</td><td>Affiche %</td><td>Glossaire</td></tr>
+    <tr><td>16</td><td>Plus d’infos</td><td>Lien</td><td>Scroll vers détail</td><td>—</td></tr>
+    <tr><td>17</td><td>Chevron détail</td><td>Chevron ▼</td><td>Scroll vers détail</td><td>—</td></tr>
+  </tbody>
+</table>
+
+---
+
+## <a id="details-17"></a>🧩 Détails des 17 éléments
+
+1. **Retour** — Chevron ◀ → Accueil  
+2. **Historique** — Tap : `history` · Long-press : info-bulle bas  
+3. **Type du tag** — Tap : copie · Long-press : fiche “type”  
+4. **Infos secteurs** — Tap : copie · Long-press : secteurs/blocs + spécificités du tag  
+5. **UID** — Tap : copie · Long-press : rôle/limites de l’UID  
+6. **Copier le tag** — Tap : écran d’attente (présenter le tag cible) · Long-press : copiable selon techno/ACL/clefs  
+7. **Émuler le tag** — Tap : ON/OFF (anneau animé) · Long-press : HCE & compatibilités  
+8. **Formater le tag** — Tap : attente + confirmation · Long-press : portée (NDEF, blocs, clefs)  
+9. **Écrire sur le tag** — Tap : page d’écriture (NDEF/RAW) · Long-press : gabarits, encodage, preview  
+10. **Cercle + icône** — Tap : liste des tags · Long-press : sélecteur d’icônes  
+11. **Cadenas (sécurité)** — Voir **Sécurité** (états, badges R/W, popup)  
+12. **Nom du tag** — Par défaut : *Type + numéro* (ex. “NTAG215 #0042”) · Tap : copie · Long-press : renommer  
+13. **Stockage utilisé** — Tap : alterne *bits ↔ blocs ↔ %* · Long-press : aide unités  
+14. **Barre de stockage** — Segments : Système (🟧), Sécurité (🟥), Données (🟦), Libre (⬜) · Tap : +/- détail · Long-press : vue brute blocs/secteurs  
+15. **Légende** — Tap : affiche les % · Long-press : glossaire (NDEF, TLV, ACL, keys…)  
+16. **Plus d’informations** — Tap : scroll vers la section de détail  
+17. **Chevron vers détail** — Tap : scroll vers la section de détail  
+
+> **Note :** Émulation **ON** → anneau **vert pointillé** autour du cercle. Tap à nouveau → **OFF**.
+
+---
+
+## <a id="tag-security"></a>🔐 Sécurité (cadenas)
+
+**États visuels**
+
+| État                | Icône & fond                 | Badges latéraux                               |
+|---------------------|------------------------------|-----------------------------------------------|
+| Non sécurisé        | Cadenas **ouvert**, fond **vert** | —                                         |
+| Sécurisé            | Cadenas **fermé**, fond **gris**  | **R** = lecture protégée · **W** = écriture protégée |
+| Mot de passe connu  | Fond **orange**              | Selon protections                             |
+
+**Popup “Sécurité” (tap)**  
+- **Champs :** Mot de passe actuel (si verrouillé), Nouveau, Confirmation  
+- **Options :** Se souvenir, Lecture, Écriture  
+- **Actions :** Annuler, Valider  
+
+> ⚠️ **Warning** — Certaines protections sont **irréversibles** selon la techno. Demander une **confirmation explicite**.
+
+---
+
+## <a id="tag-storage"></a>💾 Stockage & visualisation
+- **Stockage utilisé :** alterne **bits**, **blocs**, **%**.  
+- **Barre segmentée (ex.) :** Système ~15 % · Sécurité ~25 % · Données ~30 % · Libre = reste.  
+- **Légende :** pastilles + % (optionnels).
+
+---
+
+## <a id="tag-states"></a>🔀 États & événements (exemples)
+- `tag_open` → hydrate UI (type, UID, mémoire, sécurité).  
+- `copy_requested` / `copy_completed`.  
+- `emulation_on` / `emulation_off` (anneau vert animé).  
+- `format_requested` / `format_completed` (double confirm).  
+- `write_open`.  
+- `security_open` / `security_applied`.  
+- `name_changed`, `unit_toggled(bits|blocks|percent)`, `legend_percent_shown`.
+
+---
+
+## <a id="tag-a11y"></a>♿ Accessibilité & feedback
+- **Haptique :** copies, ON/OFF émulation, validation sécurité.  
+- **TalkBack :** `contentDescription` complets (ex. “Sécurité : écriture protégée, mot de passe connu”).  
+- **Réduction d’animations :** option pour désactiver rotation/halo.  
+- **Contrastes :** pastilles/segments ≥ **AA**.
+
+---
+
+## <a id="tag-telemetry"></a>📈 Télémétrie
+`tag_open`, `copy_requested`, `copy_completed`, `emulation_on`, `emulation_off`,  
+`format_requested`, `format_completed`, `write_open`, `security_open`, `security_applied`,  
+`name_changed`, `unit_toggled(bits|blocks|percent)`, `legend_percent_shown`.
+
+---
+
+## <a id="tag-acceptance"></a>✅ Critères d’acceptation
+- Retour → Accueil ; Historique → `history`.  
+- Type / Secteurs / UID / Nom : tap = **copie**, long-press = **aide** (ou **renommer** pour Nom).  
+- Copier / Émuler / Formater / Écrire : tap = **action**, long-press = **aide**.  
+- Émulation : **anneau vert animé** ON/OFF conforme.  
+- Cadenas : états (vert/gris/orange) + badges R/W ; popup complète.  
+- Stockage : unités OK ; barre segmentée + légende avec %.  
+- Plus d’infos / Chevron : scroll vers **Détail**.  
+- Accessibilité : labels TalkBack, contrastes, retours haptiques.
+
+---
+
+## <a id="tag-routes"></a>🔗 Routes
+- **home**  
+- **history**  
+- **tags** (liste)  
+- **tag/{uid}** (cette page)  
+- **copy_wait**  
+- **format_wait**  
+- **write**
+
+---
+
+## <a id="tag-gallery"></a>🖼️ Galerie — éléments (visuels)
+
+| # | Élément | Visuel |
+|---|---|---|
+| 1 | Chevron Retour | <img src="https://github.com/user-attachments/assets/63e62d69-ca33-4791-b759-24d755dd899a" width="90"> |
+| 2 | Historique | <img src="https://github.com/user-attachments/assets/0d70455a-062b-4eed-a3e4-cd764f2e887e" width="90"> |
+| 3 | Type du Tag | <img src="https://github.com/user-attachments/assets/5255f4a7-4106-44ef-bb18-fb9f68aed6da" width="420"> |
+| 4 | Information secteur | <img src="https://github.com/user-attachments/assets/282e19a7-9f8e-48f2-bab6-6191a22e80cd" width="320"> |
+| 5 | UID | <img src="https://github.com/user-attachments/assets/00179080-82a9-4089-b7f7-d5861905c001" width="280"> |
+| 6 | Bouton Copier | <img src="https://github.com/user-attachments/assets/e688c838-0ec1-464a-a3d8-de97e3320d54" width="160"> |
+| 7 | Bouton Émulation | <img src="https://github.com/user-attachments/assets/a7fab743-7e52-4e36-9ab7-fe1104f06b24" width="160"> |
+| 8 | Bouton Formatage | <img src="https://github.com/user-attachments/assets/347f4d5c-23e7-4040-9071-aeec6a2d784c" width="160"> |
+| 9 | Bouton Écrire | <img src="https://github.com/user-attachments/assets/1f795937-49a0-4da8-9761-3a416b4f4966" width="160"> |
+| 10 | Cadenas | <img src="https://github.com/user-attachments/assets/75d0001b-60b2-4669-8f5c-9b35df414607" width="110"> |
+| 11 | Cercle + Logo | <img src="https://github.com/user-attachments/assets/2070fb4f-a37b-4aaa-8c34-c002cf64e014" width="240"> |
+| 12 | Nom du Tag | <img src="https://github.com/user-attachments/assets/f41b3191-17da-4a70-bf52-9fc6bb8aba5c" width="340"> |
+| 13 | Stockage utilisé | <img src="https://github.com/user-attachments/assets/5546b1e9-8797-48e4-aceb-44f00d3133bd" width="280"> |
+| 14 | Barre de Stockage | <img src="https://github.com/user-attachments/assets/ffeaf573-56f2-42cd-8f8e-a9c85bcece8e" width="500"> |
+| 15 | Légende | <img src="https://github.com/user-attachments/assets/8af21b08-d58a-4084-897d-6261fc953173" width="440"> |
+| 16 | Plus d’informations | <img src="https://github.com/user-attachments/assets/a17c68cc-dbd8-46ab-8c0b-586c1b6bdf31" width="360"> |
+| 17 | Chevron détail | <img src="https://github.com/user-attachments/assets/9188366b-a9c1-42bc-bd5f-474b483e069f" width="100"> |
+
+<p align="right"><a href="#page-du-tag">⬆️ Haut de la section</a></p>
 
 ---
 
 <a id="page-de-tag-detail"></a>
-# Page de Tag (Détail)
+# Page de Tag (Détails)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Etat-D%C3%A9tails%20du%20tag-6b7280?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Etat-D%C3%A9tails%20du%20tag-22c55e?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Interactions-Copie%20%E2%80%A2%20Aide%20%E2%80%A2%20Plein%20%C3%A9cran-0ea5e9?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Accessibilit%C3%A9-TalkBack%20%E2%80%A2%20Animations%20r%C3%A9duites-6b7280?style=for-the-badge">
+</p>
+
+<sub>Tom Bigot edited this page last week · 1 revision</sub>
+
+> ### 🎯 Objectif  
+> Vue **détaillée** et **structurée par catégories** (toutes repliables).  
+> Interactions universelles : **tap** sur une valeur = **copie** · **appui long** sur nom = **aide globale** · **appui long** sur valeur = **aide contextuelle** · **Plein écran** (hex dump / cartes) si disponible.
+
+**Sommaire local :** [En-tête](#details-header) • [Catégories repliables](#details-categories) • [Exemple MIFARE Classic](#details-mifare) • [Critères DoD](#details-acceptance) • [Routes](#details-routes) • [Visuels](#details-gallery)
+
+
+- Icône : configurable depuis la page **Tag**.  
+- Nom : par défaut *Type + numéro* (ex. **NTAG215 #0042**).  
+- Stockage : chiffres lisibles + **barre** dans *Mémoire & structure*.
+
+---
+
+<a id="details-categories"></a>
+## 📚 Catégories de détails (toutes repliables)
+
+> Rappel : **Tap** = copie • **Long-press (nom)** = aide globale • **Long-press (valeur)** = aide contextuelle
+
+<details open>
+  <summary><b>Identification & métadonnées</b></summary>
+  <ul>
+    <li>Famille / Type / Révision — <i>(tap pour copier, long-press pour aide “type”)</i></li>
+    <li>UID (formaté) — <i>(tap = copier, long-press = rôle/limites)</i></li>
+    <li>Fab / Batch / Date (si dispo)</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Protocole & paramètres radio</b></summary>
+  <ul>
+    <li>ATQA / SAK / ISO — débit, frame size</li>
+    <li>Anti-collision, cascade levels</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Mémoire & structure</b></summary>
+  <ul>
+    <li>Secteurs / Blocs / B/bloc — <i>(tap = copier, long-press = structure)</i></li>
+    <li>Carte mémoire — <i>(Plein écran)</i></li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>NDEF (si présent)</b></summary>
+  <ul>
+    <li>TLV, CC, records (URI, Text, MIME…)</li>
+    <li>Preview & export</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Sécurité & contrôle d’accès</b></summary>
+  <ul>
+    <li>Clés / Password / ACL — états R/W</li>
+    <li>Popup sécurité — <i>(Valider/Annuler)</i></li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Authenticité & intégrité</b></summary>
+  <ul>
+    <li>Signatures / Compteurs / Randoms</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Compteurs & diagnostics</b></summary>
+  <ul>
+    <li>Lecture/Écriture récentes, erreurs</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Spécifique par famille</b></summary>
+  <ul>
+    <li>Ex. Value blocks (Classic), SUN (NTAG)</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Données brutes (plein écran)</b></summary>
+  <ul>
+    <li>Hex dump — <i>(Plein écran)</i></li>
+    <li>Colorisation : Système / Sécurité / Données / Libre</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Périphérique externe (si connecté)</b></summary>
+  <ul>
+    <li>État, firmware, journaux</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>Journal de lecture (optionnel)</b></summary>
+  <ul>
+    <li>Timeline, filtres, export</li>
+  </ul>
+</details>
+
+---
+
+<a id="details-mifare"></a>
+## 🧪 Exemple d’interactions : MIFARE Classic
+
+- Tap sur **Type** → copie **MIFARE Classic 1K**.  
+- Appui long sur **Type** → fiche “Qu’est-ce qu’un MIFARE Classic ?” (sectors/blocs, clés A/B, access bits, value blocks…).  
+- Appui long sur la **valeur** “MIFARE Classic 1K” → contexte : *16 secteurs, 64 blocs, keys par défaut S0..S3, blocs RO sur S15*.
+
+---
+
+<a id="details-acceptance"></a>
+## ✅ Critères d’acceptation (DoD)
+- En-tête : **icône** (gauche), **nom** (droite, tap=copy, long-press=rename), **stockage** (tap=unités).  
+- Sections **repliables** et mémorisables (optionnel).  
+- Tap sur **valeurs** = copie ; appui long sur **noms** = aide globale ; appui long sur **valeurs** = aide contextuelle.  
+- Données brutes & cartes mémoire : **plein écran**.  
+- Champs **spécifiques** par famille affichés si pertinents.  
+- Accessibilité : TalkBack complet, contrastes OK, animations réduites si demandé.
+
+---
+
+<a id="details-routes"></a>
+## 🔗 Routes
+- **tag/{uid}/details** (cette page)  
+- **tag/{uid}/raw** (plein écran : hexdump / map)  
+- **help/{topic}** (aide globale)  
+- **help/{topic}?ctx={uid}** (aide contextuelle)
+
+---
+
+<a id="details-gallery"></a>
+## 🖼️ Visuels (Détails)
+
+| Élément | Visuel |
+|---|---|
+| Résumé badge | <img src="https://github.com/user-attachments/assets/917bd0a0-6a04-4b04-a987-2bfd1759fd17" width="260"> |
+| Catégorie (header) | <img src="https://github.com/user-attachments/assets/a254a8d7-2085-4b4b-aae6-0d7a747ded4d" width="560"> |
+| Information du badge | <img src="https://github.com/user-attachments/assets/69aa9489-8b1d-4d23-bed4-6e9ae6cde57d" width="560"> |
+
+<p align="right"><a href="#page-de-tag-detail">⬆️ Haut de la section</a></p>
+
+---
+
+<a id="page-demulation"></a>
+# Page d’émulation
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Etat-%C3%89mulation%20pr%C3%AAte-22c55e?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Action-D%C3%A9marrer%20/%20Arr%C3%AAter-0ea5e9?style=for-the-badge">
 </p>
 
 > ### 🎯 Objectif  
-> Afficher les informations détaillées du tag : résumé, catégorie, données.
+> Émuler un tag (HCE) à partir d’un contenu défini.
 
-**Sommaire rapide :** [Vue d’ensemble](#detail-vue) • [Résumé](#d1-resume) • [Catégorie](#d2-categorie) • [Informations](#d3-informations)
+**Sommaire rapide :** [Vue d’ensemble](#emu-vue) • (1) Retour • (2) Historique • (3) Cercle+Logo • (4) Nom • (5) Type • (6) Secteur • (7) UID • (8) Contenu
 
 ---
 
-## <a id="detail-vue"></a>Vue d’ensemble
+## <a id="emu-vue"></a>Vue d’ensemble
 <table>
-  <thead><tr><th></th><th>N°</th><th>Section</th><th>Rôle</th></tr></thead>
+  <thead><tr><th></th><th>N°</th><th>Élément</th><th>Rôle</th></tr></thead>
   <tbody>
     <tr>
-      <td rowspan="3" align="center" valign="top">
-        <img src="https://github.com/user-attachments/assets/d3f4f1e5-e632-4e20-b4d7-e05bc44ed4c2" alt="Tag Détails - Vue d’ensemble" width="260"><br>
-        <sub>— Détails du tag —</sub>
+      <td rowspan="8" align="center" valign="top">
+        <img src="https://github.com/user-attachments/assets/b25e9613-3c16-408f-97ac-aacbf5e3e7c9" alt="Émulation - Vue d’ensemble" width="260"><br>
+        <sub>— Écran d’émulation —</sub>
       </td>
-      <td>1</td><td><a href="#d1-resume"><b>Résumé</b></a></td><td>Vue rapide</td>
+      <td>1</td><td>Chevron Retour</td><td>Navigation</td>
     </tr>
-    <tr><td>2</td><td><a href="#d2-categorie"><b>Catégorie</b></a></td><td>Organisation</td></tr>
-    <tr><td>3</td><td><a href="#d3-informations"><b>Informations</b></a></td><td>Données détaillées</td></tr>
+    <tr><td>2</td><td>Historique</td><td>Accès aux logs</td></tr>
+    <tr><td>3</td><td>Cercle + Logo</td><td>Visuel d’état</td></tr>
+    <tr><td>4</td><td>Nom du Tag</td><td>Identification</td></tr>
+    <tr><td>5</td><td>Type du Tag</td><td>Caractéristiques</td></tr>
+    <tr><td>6</td><td>Information secteur</td><td>Zones/secteurs</td></tr>
+    <tr><td>7</td><td>UID</td><td>Identité</td></tr>
+    <tr><td>8</td><td>Contenu d’émulation</td><td>Données émulées</td></tr>
   </tbody>
 </table>
 
-### <a id="d1-resume"></a>1. Résumé
-<table><tr>
-<td width="260" valign="top">
-<img src="https://github.com/user-attachments/assets/917bd0a0-6a04-4b04-a987-2bfd1759fd17" alt="Résumé du badge" width="260">
-</td>
-<td valign="top"><ul><li>Identité et état</li><li>Accès rapide</li></ul></td>
-</tr></table>
+### 1. Chevron Retour
+<img src="https://github.com/user-attachments/assets/63e62d69-ca33-4791-b759-24d755dd899a" alt="Retour" width="90">
 
-### <a id="d2-categorie"></a>2. Catégorie
-<table><tr>
-<td width="640" valign="top">
-<img src="https://github.com/user-attachments/assets/a254a8d7-2085-4b4b-aae6-0d7a747ded4d" alt="Catégorie" width="640">
-</td>
-<td valign="top"><ul><li>Regroupe les champs</li><li>Filtrage par type</li></ul></td>
-</tr></table>
+### 2. Historique
+<img src="https://github.com/user-attachments/assets/0d70455a-062b-4eed-a3e4-cd764f2e887e" alt="Historique" width="90">
 
-### <a id="d3-informations"></a>3. Informations du badge
-<table><tr>
-<td width="640" valign="top">
-<img src="https://github.com/user-attachments/assets/69aa9489-8b1d-4d23-bed4-6e9ae6cde57d" alt="Informations du badge" width="640">
-</td>
-<td valign="top"><ul><li>Données brutes et interprétées</li><li>Lecture seule / éditable selon droits</li></ul></td>
-</tr></table>
+### 3. Cercle Central + Logo
+<img src="https://github.com/user-attachments/assets/2070fb4f-a37b-4aaa-8c34-c002cf64e014" alt="Cercle + Logo" width="260">
+
+### 4. Nom du Tag
+<img src="https://github.com/user-attachments/assets/f41b3191-17da-4a70-bf52-9fc6bb8aba5c" alt="Nom du tag" width="360">
+
+### 5. Type du Tag
+<img src="https://github.com/user-attachments/assets/5255f4a7-4106-44ef-bb18-fb9f68aed6da" alt="Type du tag" width="520">
+
+### 6. Information secteur
+<img src="https://github.com/user-attachments/assets/282e19a7-9f8e-48f2-bab6-6191a22e80cd" alt="Information secteur" width="380">
+
+### 7. UID
+<img src="https://github.com/user-attachments/assets/00179080-82a9-4089-b7f7-d5861905c001" alt="UID du tag" width="320">
+
+### 8. Contenu d’émulation
+<img src="https://github.com/user-attachments/assets/056e5490-11de-42e8-98dc-0a3cc048f76a" alt="Contenu d’émulation" width="680">
 
 ---
 
 <p align="center">
-  <a href="#page-de-tag-detail">⬆️ Haut</a> • <a href="#detail-vue">Résumé</a>
+  <a href="#page-demulation">⬆️ Haut</a> • <a href="#emu-vue">Résumé</a>
 </p>
 
 ---
+
+<a id="page-decriture"></a>
+# Page d’écriture
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Etat-Pr%C3%AAte%20%C3%A0%20%C3%A9crire-f97316?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Actions-Ajouter%20%7C%20%C3%89crire-ef4444?style=for-the-badge">
+</p>
+
+> ### 🎯 Objectif  
+> Composer le contenu puis **écrire** sur le tag.
+
+**Sommaire rapide :** [Vue d’ensemble](#write-vue) • (1) Résumé • (2) Contenu • (3) Ajouter une donnée • (4) Écrire le badge
+
+---
+
+## <a id="write-vue"></a>Vue d’ensemble
+<table>
+  <thead><tr><th></th><th>N°</th><th>Élément</th><th>Rôle</th></tr></thead>
+  <tbody>
+    <tr>
+      <td rowspan="4" align="center" valign="top">
+        <img src="https://github.com/user-attachments/assets/7bbe91fa-a1b1-4626-9656-549dd3d3179e" alt="Page d’écriture - Vue d’ensemble" width="260"><br>
+        <sub>— Écrire sur le tag —</sub>
+      </td>
+      <td>1</td><td>Résumé</td><td>Contexte/aperçu</td>
+    </tr>
+    <tr><td>2</td><td>Contenu du tag</td><td>Données à écrire</td></tr>
+    <tr><td>3</td><td>Ajouter une donnée</td><td>Nouveau champ</td></tr>
+    <tr><td>4</td><td>Écrire le badge</td><td>Action d’écriture</td></tr>
+  </tbody>
+</table>
+
+### 1. Résumé
+<img src="https://github.com/user-attachments/assets/917bd0a0-6a04-4b04-a987-2bfd1759fd17" alt="Résumé" width="260">
+
+### 2. Contenu du tag
+<img src="https://github.com/user-attachments/assets/056e5490-11de-42e8-98dc-0a3cc048f76a" alt="Contenu du tag" width="680">
+
+### 3. Ajouter une donnée
+<img src="https://github.com/user-attachments/assets/c84902ed-f05d-4beb-bc24-2d2282b90c39" alt="Ajouter une donnée" width="680">
+
+### 4. Écrire le badge
+<img src="https://github.com/user-attachments/assets/569b8b23-6d73-416e-8f8e-1ba7354ba12f" alt="Écrire le badge" width="280">
+
+---
+
+<p align="center">
+  <a href="#page-decriture">⬆️ Haut</a> • <a href="#write-vue">Résumé</a>
+</p>
+
+---
+
+## 🗺️ Vue d’ensemble
+<table>
+  <tr>
+    <td valign="top" width="280" align="center">
+      <img src="https://github.com/user-attachments/assets/d3f4f1e5-e632-4e20-b4d7-e05bc44ed4c2" alt="Page Détails - Vue d’ensemble" width="260"><br>
+      <sub>— Détails du Tag —</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Haut :</b> icône • nom • stockage (tap = unités)</li>
+        <li><b>Centre :</b> sections repliables (mémoire, NDEF, sécurité…)</li>
+        <li><b>Bas :</b> données brutes (plein écran), périphérique, journal</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+<a id="details-header"></a>
+## 🧱 En-tête (icône, nom, stockage)
+
+
 
 <a id="page-demulation"></a>
 # Page d’émulation
