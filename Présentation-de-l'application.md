@@ -429,3 +429,57 @@
 <p align="center">
   <a href="#page-dattente-de-scan">⬆️ Retour en haut</a> • <a href="#vue-densemble-scan">Résumé</a> • <a href="#6-bouton-annuler">Annuler</a>
 </p>
+
+Page d'attente de scan
+![Page D'attente de Scan Vue D'ensemble](https://github.com/user-attachments/assets/464174cb-9b22-45c4-b43d-ef78c8693d89)
+<img width="507" height="520" alt="Cercle Central de Chargement 1" src="https://github.com/user-attachments/assets/fad86e17-b218-44d5-8c93-4dac66a91601" />
+<img width="531" height="93" alt="Scannez le Tag 2" src="https://github.com/user-attachments/assets/b0af7747-9c16-45dd-a944-dd94879dd6a4" />
+<img width="192" height="59" alt="Annuler 3" src="https://github.com/user-attachments/assets/42fee65e-6217-42f1-9776-c82706273dc1" />
+
+Page du Tag
+<img width="1080" height="1920" alt="Vue d'ensemble" src="https://github.com/user-attachments/assets/7136ba76-0fb1-4f9f-aa0c-717ddea58d62" />
+<img width="112" height="107" alt="Chevron Retour 1" src="https://github.com/user-attachments/assets/63e62d69-ca33-4791-b759-24d755dd899a" />
+<img width="106" height="100" alt="Historique 2" src="https://github.com/user-attachments/assets/0d70455a-062b-4eed-a3e4-cd764f2e887e" />
+<img width="966" height="118" alt="Type du Tag 3" src="https://github.com/user-attachments/assets/5255f4a7-4106-44ef-bb18-fb9f68aed6da" />
+<img width="746" height="77" alt="Information secteur 4" src="https://github.com/user-attachments/assets/282e19a7-9f8e-48f2-bab6-6191a22e80cd" />
+<img width="526" height="75" alt="UID 5" src="https://github.com/user-attachments/assets/00179080-82a9-4089-b7f7-d5861905c001" />
+<img width="232" height="234" alt="Bouton émulation 6" src="https://github.com/user-attachments/assets/a7fab743-7e52-4e36-9ab7-fe1104f06b24" />
+<img width="204" height="196" alt="Bouton Formatage 7" src="https://github.com/user-attachments/assets/347f4d5c-23e7-4040-9071-aeec6a2d784c" />
+<img width="209" height="196" alt="Bouton Copier le tag 8" src="https://github.com/user-attachments/assets/e688c838-0ec1-464a-a3d8-de97e3320d54" />
+<img width="210" height="206" alt="Bouton Ecrire 9" src="https://github.com/user-attachments/assets/1f795937-49a0-4da8-9761-3a416b4f4966" />
+<img width="135" height="135" alt="Cadenas de protection 10" src="https://github.com/user-attachments/assets/75d0001b-60b2-4669-8f5c-9b35df414607" />
+<img width="621" height="613" alt="Cercle Central + Logo 11" src="https://github.com/user-attachments/assets/2070fb4f-a37b-4aaa-8c34-c002cf64e014" />
+<img width="386" height="119" alt="Nom du Tag 12" src="https://github.com/user-attachments/assets/f41b3191-17da-4a70-bf52-9fc6bb8aba5c" />
+<img width="305" height="55" alt="Stockage utilisée 13" src="https://github.com/user-attachments/assets/5546b1e9-8797-48e4-aceb-44f00d3133bd" />
+<img width="763" height="69" alt="Barre de Stockage 14" src="https://github.com/user-attachments/assets/ffeaf573-56f2-42cd-8f8e-a9c85bcece8e" />
+<img width="528" height="45" alt="Legende Stockage 15" src="https://github.com/user-attachments/assets/8af21b08-d58a-4084-897d-6261fc953173" />
+<img width="434" height="66" alt="Plus D'information 16" src="https://github.com/user-attachments/assets/a17c68cc-dbd8-46ab-8c0b-586c1b6bdf31" />
+<img width="125" height="70" alt="Chevron Plus 'information" src="https://github.com/user-attachments/assets/9188366b-a9c1-42bc-bd5f-474b483e069f" />
+
+Page de Tag (Détail)
+
+<img width="1080" height="1920" alt="Page de Tag (Détails) Vue d'ensemble" src="https://github.com/user-attachments/assets/d3f4f1e5-e632-4e20-b4d7-e05bc44ed4c2" />
+<img width="315" height="129" alt="Resume Badge 1" src="https://github.com/user-attachments/assets/917bd0a0-6a04-4b04-a987-2bfd1759fd17" />
+<img width="1268" height="100" alt="Cathégorie 2" src="https://github.com/user-attachments/assets/a254a8d7-2085-4b4b-aae6-0d7a747ded4d" />
+<img width="1279" height="376" alt="Information du Badge 3" src="https://github.com/user-attachments/assets/69aa9489-8b1d-4d23-bed4-6e9ae6cde57d" />
+
+Page d'emulation
+
+<img width="1080" height="1920" alt="Page de D'emulation Vue d'ensemble" src="https://github.com/user-attachments/assets/b25e9613-3c16-408f-97ac-aacbf5e3e7c9" />
+<img width="112" height="107" alt="Chevron Retour 1" src="https://github.com/user-attachments/assets/63e62d69-ca33-4791-b759-24d755dd899a" />
+<img width="106" height="100" alt="Historique 2" src="https://github.com/user-attachments/assets/0d70455a-062b-4eed-a3e4-cd764f2e887e" />
+<img width="621" height="613" alt="Cercle Central + Logo 3" src="https://github.com/user-attachments/assets/2070fb4f-a37b-4aaa-8c34-c002cf64e014" />
+<img width="386" height="119" alt="Nom du Tag 4" src="https://github.com/user-attachments/assets/f41b3191-17da-4a70-bf52-9fc6bb8aba5c" />
+<img width="966" height="118" alt="Type du Tag 5" src="https://github.com/user-attachments/assets/5255f4a7-4106-44ef-bb18-fb9f68aed6da" />
+<img width="746" height="77" alt="Information secteur 6" src="https://github.com/user-attachments/assets/282e19a7-9f8e-48f2-bab6-6191a22e80cd" />
+<img width="526" height="75" alt="UID 7" src="https://github.com/user-attachments/assets/00179080-82a9-4089-b7f7-d5861905c001" />
+<img width="907" height="188" alt="Contenue de l'emulation (tag) 8" src="https://github.com/user-attachments/assets/056e5490-11de-42e8-98dc-0a3cc048f76a" />
+
+Page D'ecriture
+
+<img width="1080" height="1920" alt="Page D'écriture Vue d'ensemble" src="https://github.com/user-attachments/assets/7bbe91fa-a1b1-4626-9656-549dd3d3179e" />
+<img width="315" height="129" alt="Resume Badge 1" src="https://github.com/user-attachments/assets/917bd0a0-6a04-4b04-a987-2bfd1759fd17" />
+<img width="907" height="188" alt="Contenue du Tag 2" src="https://github.com/user-attachments/assets/056e5490-11de-42e8-98dc-0a3cc048f76a" />
+<img width="1294" height="99" alt="Ajouter une Donnée 3" src="https://github.com/user-attachments/assets/c84902ed-f05d-4beb-bc24-2d2282b90c39" />
+<img width="306" height="305" alt="Ecrire le badge 4" src="https://github.com/user-attachments/assets/569b8b23-6d73-416e-8f8e-1ba7354ba12f" />
+
